@@ -1,0 +1,225 @@
+{
+ "repo": "https://github.com/Blasphemer/attic",
+ "commit": "028ccf419f490b5507144209c5f430c71dbb08e7",
+ "dir": "sprites/lost_soul/cwolf",
+ "author": "cwolf (Blasphemer contributor)",
+ "license": "BSD-3-Clause",
+ "frames": {
+  "WRTHA1": {
+   "from": "sprites/lost_soul/cwolf/impxa1.gif",
+   "sha256": "c032fca657e5ad1c"
+  },
+  "WRTHA5": {
+   "from": "sprites/lost_soul/cwolf/impxa5.gif",
+   "sha256": "183d8e2b347b5677"
+  },
+  "WRTHA6A4": {
+   "from": "sprites/lost_soul/cwolf/impxa6a4.gif",
+   "sha256": "b34b431ac9e033fc"
+  },
+  "WRTHA7A3": {
+   "from": "sprites/lost_soul/cwolf/impxa7a3.gif",
+   "sha256": "91051041ac37f2a3"
+  },
+  "WRTHA8A2": {
+   "from": "sprites/lost_soul/cwolf/impxa8a2.gif",
+   "sha256": "33a2a9a4cdd34ca2"
+  },
+  "WRTHB1": {
+   "from": "sprites/lost_soul/cwolf/impxb1.gif",
+   "sha256": "0a19e10c38b329e8"
+  },
+  "WRTHB5": {
+   "from": "sprites/lost_soul/cwolf/impxb5.gif",
+   "sha256": "6144e2e262bf721a"
+  },
+  "WRTHB6B4": {
+   "from": "sprites/lost_soul/cwolf/impxb6b4.gif",
+   "sha256": "b39e8b390dc04b8a"
+  },
+  "WRTHB7B3": {
+   "from": "sprites/lost_soul/cwolf/impxb7b3.gif",
+   "sha256": "df7288effce4c730"
+  },
+  "WRTHB8B2": {
+   "from": "sprites/lost_soul/cwolf/impxb8b2.gif",
+   "sha256": "2d754632018d5bbc"
+  },
+  "WRTHC1": {
+   "from": "sprites/lost_soul/cwolf/impxc1.gif",
+   "sha256": "c032fca657e5ad1c"
+  },
+  "WRTHC5": {
+   "from": "sprites/lost_soul/cwolf/impxc5.gif",
+   "sha256": "183d8e2b347b5677"
+  },
+  "WRTHC6C4": {
+   "from": "sprites/lost_soul/cwolf/impxc6c4.gif",
+   "sha256": "b34b431ac9e033fc"
+  },
+  "WRTHC7C3": {
+   "from": "sprites/lost_soul/cwolf/impxc7c3.gif",
+   "sha256": "91051041ac37f2a3"
+  },
+  "WRTHC8C2": {
+   "from": "sprites/lost_soul/cwolf/impxc8c2.gif",
+   "sha256": "33a2a9a4cdd34ca2"
+  },
+  "WRTHD1": {
+   "from": "sprites/lost_soul/cwolf/impxd1.gif",
+   "sha256": "fa94227c39594ade"
+  },
+  "WRTHD5": {
+   "from": "sprites/lost_soul/cwolf/impxd5.gif",
+   "sha256": "d199c22ce4501663"
+  },
+  "WRTHD6D4": {
+   "from": "sprites/lost_soul/cwolf/impxd6d4.gif",
+   "sha256": "c9eca12b95114b91"
+  },
+  "WRTHD7D3": {
+   "from": "sprites/lost_soul/cwolf/impxd7d3.gif",
+   "sha256": "4ba92fcde8072e6f"
+  },
+  "WRTHD8D2": {
+   "from": "sprites/lost_soul/cwolf/impxd8d2.gif",
+   "sha256": "c6bfc18b9e572121"
+  },
+  "WRTHE1": {
+   "from": "sprites/lost_soul/cwolf/impxe1.gif",
+   "sha256": "d5fd48823a041f64"
+  },
+  "WRTHE5": {
+   "from": "sprites/lost_soul/cwolf/impxe5.gif",
+   "sha256": "0474a2acad6e30fa"
+  },
+  "WRTHE6E4": {
+   "from": "sprites/lost_soul/cwolf/impxe6e4.gif",
+   "sha256": "256cde1f185d8121"
+  },
+  "WRTHE7E3": {
+   "from": "sprites/lost_soul/cwolf/impxe7e3.gif",
+   "sha256": "af6e3b1672210e32"
+  },
+  "WRTHE8E2": {
+   "from": "sprites/lost_soul/cwolf/impxe8e2.gif",
+   "sha256": "3654aa02518acaa0"
+  },
+  "WRTHF1": {
+   "from": "sprites/lost_soul/cwolf/impxf1.gif",
+   "sha256": "1e26ca68fd0dfbbb"
+  },
+  "WRTHF5": {
+   "from": "sprites/lost_soul/cwolf/impxf5.gif",
+   "sha256": "d4635d19a4abd7fb"
+  },
+  "WRTHF6F4": {
+   "from": "sprites/lost_soul/cwolf/impxf6f4.gif",
+   "sha256": "6a04119ef1a5aa12"
+  },
+  "WRTHF7F3": {
+   "from": "sprites/lost_soul/cwolf/impxf7f3.gif",
+   "sha256": "767d9205694edf1d"
+  },
+  "WRTHF8F2": {
+   "from": "sprites/lost_soul/cwolf/impxf8f2.gif",
+   "sha256": "2edbd04bfa5603c3"
+  },
+  "WRTHG1": {
+   "from": "sprites/lost_soul/cwolf/impxg1.gif",
+   "sha256": "fa94227c39594ade"
+  },
+  "WRTHG5": {
+   "from": "sprites/lost_soul/cwolf/impxg5.gif",
+   "sha256": "d199c22ce4501663"
+  },
+  "WRTHG6G4": {
+   "from": "sprites/lost_soul/cwolf/impxg6g4.gif",
+   "sha256": "c9eca12b95114b91"
+  },
+  "WRTHG7G3": {
+   "from": "sprites/lost_soul/cwolf/impxg7g3.gif",
+   "sha256": "4ba92fcde8072e6f"
+  },
+  "WRTHG8G2": {
+   "from": "sprites/lost_soul/cwolf/impxg8g2.gif",
+   "sha256": "c6bfc18b9e572121"
+  },
+  "WRTHH0": {
+   "from": "sprites/lost_soul/cwolf/impxh0.gif",
+   "sha256": "dc28b64006cc332c"
+  },
+  "WRTHI0": {
+   "from": "sprites/lost_soul/cwolf/impxi0.gif",
+   "sha256": "d9bffef317496d9e"
+  },
+  "WRTHJ0": {
+   "from": "sprites/lost_soul/cwolf/impxj0.gif",
+   "sha256": "d9bffef317496d9e"
+  },
+  "WRTHK0": {
+   "from": "sprites/lost_soul/cwolf/impxk0.gif",
+   "sha256": "d9bffef317496d9e"
+  },
+  "WRTHL0": {
+   "from": "sprites/lost_soul/cwolf/impxl0.gif",
+   "sha256": "d9bffef317496d9e"
+  },
+  "WRTHM0": {
+   "from": "sprites/lost_soul/cwolf/impxm0.gif",
+   "sha256": "d9bffef317496d9e"
+  },
+  "WRTHN0": {
+   "from": "sprites/lost_soul/cwolf/impxn0.gif",
+   "sha256": "d9bffef317496d9e"
+  },
+  "WRTHO0": {
+   "from": "sprites/lost_soul/cwolf/impxo0.gif",
+   "sha256": "d9bffef317496d9e"
+  },
+  "WRTHP0": {
+   "from": "sprites/lost_soul/cwolf/impxp0.gif",
+   "sha256": "d9bffef317496d9e"
+  },
+  "WRTHQ0": {
+   "from": "sprites/lost_soul/cwolf/impxq0.gif",
+   "sha256": "d9bffef317496d9e"
+  },
+  "WRTHR0": {
+   "from": "sprites/lost_soul/cwolf/impxr0.gif",
+   "sha256": "d9bffef317496d9e"
+  },
+  "WRTHS0": {
+   "from": "sprites/lost_soul/cwolf/impxs0.gif",
+   "sha256": "dc28b64006cc332c"
+  },
+  "WRTHT0": {
+   "from": "sprites/lost_soul/cwolf/impxt0.gif",
+   "sha256": "6144e2e262bf721a"
+  },
+  "WRTHU0": {
+   "from": "sprites/lost_soul/cwolf/impxu0.gif",
+   "sha256": "0474a2acad6e30fa"
+  },
+  "WRTHV0": {
+   "from": "sprites/lost_soul/cwolf/impxv0.gif",
+   "sha256": "d4635d19a4abd7fb"
+  },
+  "WRTHW0": {
+   "from": "sprites/lost_soul/cwolf/impxw0.gif",
+   "sha256": "d199c22ce4501663"
+  },
+  "WRTHX0": {
+   "from": "sprites/lost_soul/cwolf/impxx0.gif",
+   "sha256": "d9bffef317496d9e"
+  },
+  "WRTHY0": {
+   "from": "sprites/lost_soul/cwolf/impxy0.gif",
+   "sha256": "d9bffef317496d9e"
+  },
+  "WRTHZ0": {
+   "from": "sprites/lost_soul/cwolf/impxz0.gif",
+   "sha256": "d9bffef317496d9e"
+  }
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "page": "https://opengameart.org/content/fantasy-fps-hands",
+ "author": "Ragnar Random",
+ "license": "CC0 1.0",
+ "files": {
+  "weaponspell1.png": "fef5011644219d2bac7c0d090382ed853f94d392af488814350c613be81ca52c",
+  "weaponspell2.png": "a726da5a1524747bf724cd47e72c9c8da55cd0f5a69cd94e08678b402e1f3716",
+  "weaponspell3.png": "f7eea2c4cdd5be8c39ea5c9bdd4321b6e30f821fc9ac1c368a057660db0841ac",
+  "weaponstaff.png": "1f5e0c81949da0867dda987286251ace207274201a30e3e4232b37b50672c91e"
+ },
+ "frames": {
+  "CSPLA0": {
+   "from": "weaponspell1.png",
+   "pixels": 879,
+   "size": [
+    44,
+    35
+   ],
+   "mirrored": true
+  },
+  "CSPLB0": {
+   "from": "weaponspell1.png",
+   "pixels": 1007,
+   "size": [
+    47,
+    41
+   ],
+   "mirrored": true
+  },
+  "CSPLC0": {
+   "from": "weaponspell1.png",
+   "pixels": 988,
+   "size": [
+    48,
+    44
+   ],
+   "mirrored": true
+  },
+  "CSPLD0": {
+   "from": "weaponspell2.png",
+   "pixels": 871,
+   "size": [
+    42,
+    34
+   ],
+   "mirrored": true
+  },
+  "CSPLE0": {
+   "from": "weaponspell2.png",
+   "pixels": 930,
+   "size": [
+    44,
+    40
+   ],
+   "mirrored": true
+  },
+  "CSPLF0": {
+   "from": "weaponspell2.png",
+   "pixels": 778,
+   "size": [
+    39,
+    35
+   ],
+   "mirrored": true
+  },
+  "CSPLG0": {
+   "from": "weaponspell3.png",
+   "pixels": 1011,
+   "size": [
+    53,
+    35
+   ],
+   "mirrored": true
+  },
+  "CSPLH0": {
+   "from": "weaponspell3.png",
+   "pixels": 855,
+   "size": [
+    47,
+    37
+   ],
+   "mirrored": true
+  },
+  "CSPLI0": {
+   "from": "weaponspell3.png",
+   "pixels": 886,
+   "size": [
+    49,
+    39
+   ],
+   "mirrored": true
+  }
+ }
+}

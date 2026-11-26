@@ -3,11 +3,11 @@
   "warnings": [
     "skipped warrior:SRCR0 (not a sprite lump name)"
   ],
-  "contentVersion": "fc55332",
-  "built": "2026-11-26T11:36:30.507Z",
-  "bytes": 1374207,
-  "sha256": "9c6a765b0647bf1d1efb447fd1c19a6ff01c9ad50e2fa92a9f672e40463201f5",
-  "files": 314,
+  "contentVersion": "a9e33c5",
+  "built": "2026-11-26T16:05:51.275Z",
+  "bytes": 3784715,
+  "sha256": "156e14bd9a2b5b7059e5cb2190bfd1d2ef02350d90ceaed132b20a91abf0cd48",
+  "files": 1011,
   "maps": {
     "MAP01": {
       "name": "MAP01 — The Forgotten Crypt: Engine Foundation Dungeon",
@@ -15,17 +15,35 @@
       "linedefs": 264,
       "sidedefs": 324,
       "sectors": 21,
-      "things": 42,
+      "things": 46,
       "reachableCells": 408
     },
     "MAP02": {
       "name": "MAP02 — The Ossuary Stair",
-      "vertices": 91,
-      "linedefs": 48,
-      "sidedefs": 56,
-      "sectors": 3,
-      "things": 5,
-      "reachableCells": 70
+      "vertices": 376,
+      "linedefs": 172,
+      "sidedefs": 210,
+      "sectors": 11,
+      "things": 28,
+      "reachableCells": 304
+    },
+    "MAP03": {
+      "name": "MAP03 — The Guardian's Vault",
+      "vertices": 322,
+      "linedefs": 124,
+      "sidedefs": 150,
+      "sectors": 7,
+      "things": 16,
+      "reachableCells": 268
+    },
+    "MAP04": {
+      "name": "MAP04 — Proving Grounds (development)",
+      "vertices": 1155,
+      "linedefs": 168,
+      "sidedefs": 204,
+      "sectors": 2,
+      "things": 28,
+      "reachableCells": 1071
     }
   }
 }

@@ -1,12 +1,12 @@
 {
- "app": "1.0.0+fc55332",
+ "app": "1.0.0+a9e33c5",
  "engine": "0318f5c7106e",
- "content": "9c6a765b0647",
- "assets": "39fac8a36f9b",
+ "content": "156e14bd9a2b",
+ "assets": "859d6aabf45d",
  "saveFormat": 1,
- "buildId": "217f442db7f80fe6",
- "built": "2026-11-26T11:36:35.781Z",
- "totalBytes": 84100771,
+ "buildId": "189e9776075198c8",
+ "built": "2026-11-26T16:06:29.028Z",
+ "totalBytes": 86525237,
  "files": [
   {
    "path": "assets/modulepreload-polyfill-B5Qt9EMX.js",
@@ -14,9 +14,9 @@
    "sha256": "d2a32840421496e872ade591618d2fa5c33797605d1aec04301717e5a90757d0"
   },
   {
-   "path": "assets/play-Dple6qu3.js",
-   "bytes": 67903,
-   "sha256": "498e6b698cd28f08992dbb48bb197770e2e3fa445fde5490ebd52007f73490c0"
+   "path": "assets/play-DyShGevz.js",
+   "bytes": 68706,
+   "sha256": "d817586ba8bf27d9a6bc05f8a3b17b353f4f4bc12fe1e539f04bb37a05dc29d6"
   },
   {
    "path": "coi-register.js",
@@ -30,8 +30,8 @@
   },
   {
    "path": "engine/engine-meta.json",
-   "bytes": 2319,
-   "sha256": "c608b9076a676106bb15313c414b010a2c75cabb119e65f6ecf754cb23ca69e5"
+   "bytes": 2258,
+   "sha256": "3093f381ef58a372777add5b1feb3757308992659a92124287177309ae3f307e"
   },
   {
    "path": "engine/fm_banks/GENMIDI.GS.wopl",
@@ -85,13 +85,13 @@
   },
   {
    "path": "game/forgotten-crypt.json",
-   "bytes": 747,
-   "sha256": "45ac81064f71bdfc21e5e0ae97880458c8af56cf64948a41ace98903e6429b45"
+   "bytes": 1179,
+   "sha256": "9096319cfe1802c80e5a203f4faf7d795d8f53680037a7351ca794d8e21ab959"
   },
   {
    "path": "game/forgotten-crypt.pk3",
-   "bytes": 1374207,
-   "sha256": "9c6a765b0647bf1d1efb447fd1c19a6ff01c9ad50e2fa92a9f672e40463201f5"
+   "bytes": 3784715,
+   "sha256": "156e14bd9a2b5b7059e5cb2190bfd1d2ef02350d90ceaed132b20a91abf0cd48"
   },
   {
    "path": "icons/apple-touch-icon.png",
@@ -151,7 +151,7 @@
   {
    "path": "play.html",
    "bytes": 13283,
-   "sha256": "b244fd9ba4419822f44b676f2aa66a4d3ebb9c97a5c2eae405964be9219d3995"
+   "sha256": "c164ea00c6c0db2ee0fe24fb6d1291d045490c42d269d9bbd2780d8eead71a0d"
   },
   {
    "path": "play.webmanifest",
@@ -164,6 +164,11 @@
    "sha256": "c4dcd992513b6540c9b140d0f77f36a3fc0104fed680f1984c2cc9429e85a61f"
   },
   {
+   "path": "ui/block.png",
+   "bytes": 962,
+   "sha256": "6f6a7c16e827ed9d501365fbab27f39e6d610ad4e343e1a6b161aa9e247321e8"
+  },
+  {
    "path": "ui/frame.png",
    "bytes": 1432,
    "sha256": "4cda53d3e8b61dce040eb04f1a3b9470a114182aac269e86a57ed1688fc2c420"
@@ -172,6 +177,11 @@
    "path": "ui/framePressed.png",
    "bytes": 419,
    "sha256": "976a0103a7deb9601ff0c00fc78caf354b15af078bd866ddcf0795e5d2e66af9"
+  },
+  {
+   "path": "ui/heavy.png",
+   "bytes": 8700,
+   "sha256": "7f768a6f84644ba14271e19fad1906ccb5cc0e7e50a3acb5e67eb50c7a72e50e"
   },
   {
    "path": "ui/mana.png",
@@ -189,6 +199,11 @@
    "sha256": "6d0204c6f8fdc4b9db1b7be4db97f3b0a399d2d91517ee1ab678a87d940c15d6"
   },
   {
+   "path": "ui/nextspell.png",
+   "bytes": 863,
+   "sha256": "aff3e55e8463503bec1adbd8308c4c3cafc4a12a92f7b97f93322eb6a6ca39a6"
+  },
+  {
    "path": "ui/potion.png",
    "bytes": 479,
    "sha256": "bd9d6e6cbea16c15a303ae8d16f8ab6d59abba6f69d214d611f6eb75ca538d11"
@@ -199,14 +214,19 @@
    "sha256": "6f6a7c16e827ed9d501365fbab27f39e6d610ad4e343e1a6b161aa9e247321e8"
   },
   {
+   "path": "ui/spell.png",
+   "bytes": 894,
+   "sha256": "e4bcc077b9427934932660fd9f9add387d1a72911190addfe49791d114718016"
+  },
+  {
    "path": "ui/sprint.png",
    "bytes": 544,
    "sha256": "ea7d82b1dd620da6de363bfcfcfbcb5268733ac385fb7db3ee9a5ff9ed31515c"
   },
   {
    "path": "ui/touch-ui.json",
-   "bytes": 3867,
-   "sha256": "edb4da9e4deef33b686112b5bd432d17fd0a0133c564154213a6bda7093fbb4a"
+   "bytes": 5232,
+   "sha256": "1c5e3684608aa84a8e5b00c1b178e32056f1f9a2ba19027d526adecca5626787"
   },
   {
    "path": "ui/use.png",

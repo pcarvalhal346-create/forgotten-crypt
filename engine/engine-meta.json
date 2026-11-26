@@ -2,7 +2,7 @@
   "engine": "UZDoom 4.14.3",
   "portCommit": "5c2f1e155e3febe4cb7d1694d8b44bfa450df81e",
   "pinnedCommit": "5c2f1e155e3febe4cb7d1694d8b44bfa450df81e",
-  "emscripten": "emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 3.1.74 (1092ec30a3fb1d46b1782ff1b4db5094d3d06ae5)",
+  "emscripten": "/bin/sh: 1: /root/emsdk/upstream/emscripten/emcc: not found",
   "emsdkPinned": "3.1.74",
   "buildDate": "2026-11-26T05:54:16.787Z",
   "configuration": {
