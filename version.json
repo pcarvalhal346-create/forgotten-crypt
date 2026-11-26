@@ -1,12 +1,12 @@
 {
- "app": "1.0.0+652ded4",
+ "app": "1.0.0+e67a8c3",
  "engine": "0318f5c7106e",
- "content": "49c0a5c92ff8",
+ "content": "73478ad4e936",
  "assets": "859d6aabf45d",
  "saveFormat": 1,
- "buildId": "c3bb28cf363327a0",
- "built": "2026-11-26T17:00:48.956Z",
- "totalBytes": 86531065,
+ "buildId": "da85d86b7eb40407",
+ "built": "2026-11-26T17:08:32.716Z",
+ "totalBytes": 86550389,
  "files": [
   {
    "path": "assets/modulepreload-polyfill-B5Qt9EMX.js",
@@ -86,12 +86,12 @@
   {
    "path": "game/forgotten-crypt.json",
    "bytes": 1179,
-   "sha256": "ec1c268cc415f361e7e83b9c2310493ed1d4dafd501fcda6a0f03f65e001ee5e"
+   "sha256": "9ad030c734dfc194cea06213b63d8a5fcd4534003ddd5cefb601704c86984282"
   },
   {
    "path": "game/forgotten-crypt.pk3",
-   "bytes": 3790543,
-   "sha256": "49c0a5c92ff8c161fe92b05d0ec8558f91765bc84a065095e4d85d2211f2c0b5"
+   "bytes": 3809867,
+   "sha256": "73478ad4e936233b09c839a6f0650c67623f879247ed61a491d320a5399428e2"
   },
   {
    "path": "icons/apple-touch-icon.png",
