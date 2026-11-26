@@ -3,10 +3,10 @@
   "warnings": [
     "skipped warrior:SRCR0 (not a sprite lump name)"
   ],
-  "contentVersion": "51ff8dc",
-  "built": "2026-11-26T16:11:53.978Z",
-  "bytes": 3786328,
-  "sha256": "f7db7ce691b05342a020bf8b6aea7759a828e8256274a95c16fe8a90c2daa6e2",
+  "contentVersion": "652ded4",
+  "built": "2026-11-26T17:00:31.918Z",
+  "bytes": 3790543,
+  "sha256": "49c0a5c92ff8c161fe92b05d0ec8558f91765bc84a065095e4d85d2211f2c0b5",
   "files": 1011,
   "maps": {
     "MAP01": {
