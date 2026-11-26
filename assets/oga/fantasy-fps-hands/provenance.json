@@ -13,82 +13,100 @@
    "from": "weaponspell1.png",
    "pixels": 879,
    "size": [
-    44,
-    35
+    92,
+    83
    ],
-   "mirrored": true
+   "mirrored": true,
+   "sleeveExtendedBy": 48,
+   "padLeft": 48
   },
   "CSPLB0": {
    "from": "weaponspell1.png",
    "pixels": 1007,
    "size": [
-    47,
-    41
+    95,
+    89
    ],
-   "mirrored": true
+   "mirrored": true,
+   "sleeveExtendedBy": 48,
+   "padLeft": 48
   },
   "CSPLC0": {
    "from": "weaponspell1.png",
    "pixels": 988,
    "size": [
-    48,
-    44
+    90,
+    92
    ],
-   "mirrored": true
+   "mirrored": true,
+   "sleeveExtendedBy": 48,
+   "padLeft": 42
   },
   "CSPLD0": {
    "from": "weaponspell2.png",
    "pixels": 871,
    "size": [
-    42,
-    34
+    78,
+    82
    ],
-   "mirrored": true
+   "mirrored": true,
+   "sleeveExtendedBy": 48,
+   "padLeft": 36
   },
   "CSPLE0": {
    "from": "weaponspell2.png",
    "pixels": 930,
    "size": [
-    44,
-    40
+    65,
+    88
    ],
-   "mirrored": true
+   "mirrored": true,
+   "sleeveExtendedBy": 48,
+   "padLeft": 21
   },
   "CSPLF0": {
    "from": "weaponspell2.png",
    "pixels": 778,
    "size": [
-    39,
-    35
+    57,
+    83
    ],
-   "mirrored": true
+   "mirrored": true,
+   "sleeveExtendedBy": 48,
+   "padLeft": 18
   },
   "CSPLG0": {
    "from": "weaponspell3.png",
    "pixels": 1011,
    "size": [
-    53,
-    35
+    106,
+    83
    ],
-   "mirrored": true
+   "mirrored": true,
+   "sleeveExtendedBy": 48,
+   "padLeft": 53
   },
   "CSPLH0": {
    "from": "weaponspell3.png",
    "pixels": 855,
    "size": [
-    47,
-    37
+    68,
+    85
    ],
-   "mirrored": true
+   "mirrored": true,
+   "sleeveExtendedBy": 48,
+   "padLeft": 21
   },
   "CSPLI0": {
    "from": "weaponspell3.png",
    "pixels": 886,
    "size": [
-    49,
-    39
+    82,
+    87
    ],
-   "mirrored": true
+   "mirrored": true,
+   "sleeveExtendedBy": 48,
+   "padLeft": 33
   }
  }
 }
