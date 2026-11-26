@@ -153,6 +153,16 @@
       "author": "ETTiNGRiNDER",
       "license": "CC0 1.0"
     },
+    "bag": {
+      "file": "public/ui/bag.png",
+      "atlas": "file",
+      "frame": "public/assets/oga/dark-fantasy-items/bag.png",
+      "purpose": "inventory button (OpenGameArt, CC0)",
+      "bytes": 712,
+      "source": "https://opengameart.org/content/dark-fantasy-item-sprites",
+      "author": "ETTiNGRiNDER",
+      "license": "CC0 1.0"
+    },
     "frame": {
       "file": "public/ui/frame.png",
       "atlas": "hud",

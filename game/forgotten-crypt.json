@@ -3,11 +3,11 @@
   "warnings": [
     "skipped warrior:SRCR0 (not a sprite lump name)"
   ],
-  "contentVersion": "e67a8c3",
-  "built": "2026-11-26T17:08:26.855Z",
-  "bytes": 3809867,
-  "sha256": "73478ad4e936233b09c839a6f0650c67623f879247ed61a491d320a5399428e2",
-  "files": 1011,
+  "contentVersion": "fc0db17",
+  "built": "2026-11-26T22:13:30.766Z",
+  "bytes": 4014851,
+  "sha256": "1c024a6f59d32e71065d9dcbaf7444414f9d31d425a804aae27f2808df4f0c25",
+  "files": 1100,
   "maps": {
     "MAP01": {
       "name": "MAP01 — The Forgotten Crypt: Engine Foundation Dungeon",
@@ -15,7 +15,7 @@
       "linedefs": 264,
       "sidedefs": 324,
       "sectors": 21,
-      "things": 46,
+      "things": 48,
       "reachableCells": 408
     },
     "MAP02": {
@@ -24,7 +24,7 @@
       "linedefs": 172,
       "sidedefs": 210,
       "sectors": 11,
-      "things": 28,
+      "things": 30,
       "reachableCells": 304
     },
     "MAP03": {
@@ -42,7 +42,7 @@
       "linedefs": 168,
       "sidedefs": 204,
       "sectors": 2,
-      "things": 28,
+      "things": 32,
       "reachableCells": 1071
     }
   }

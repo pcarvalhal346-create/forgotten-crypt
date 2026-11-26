@@ -1,0 +1,5 @@
+"496 pixel art icons for medieval/fantasy RPG" by Henrique Lazarini (7Soul1)
+Source: https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg
+Licence: CC0 1.0 (Creative Commons Zero — public domain dedication), as stated on the source page.
+https://creativecommons.org/publicdomain/zero/1.0/
+Only the icons used by the game are kept here (zip sha256 82167b463d20fdc2c0cb641e061503bb77816558087270e50eb66ad34cf75658).

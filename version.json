@@ -1,12 +1,12 @@
 {
- "app": "1.0.0+e67a8c3",
+ "app": "1.0.0+fc0db17",
  "engine": "0318f5c7106e",
- "content": "73478ad4e936",
+ "content": "1c024a6f59d3",
  "assets": "859d6aabf45d",
  "saveFormat": 1,
- "buildId": "da85d86b7eb40407",
- "built": "2026-11-26T17:08:32.716Z",
- "totalBytes": 86550389,
+ "buildId": "bd5f94b08e816367",
+ "built": "2026-11-26T22:14:04.741Z",
+ "totalBytes": 86804306,
  "files": [
   {
    "path": "assets/modulepreload-polyfill-B5Qt9EMX.js",
@@ -14,9 +14,9 @@
    "sha256": "d2a32840421496e872ade591618d2fa5c33797605d1aec04301717e5a90757d0"
   },
   {
-   "path": "assets/play-DyShGevz.js",
-   "bytes": 68706,
-   "sha256": "d817586ba8bf27d9a6bc05f8a3b17b353f4f4bc12fe1e539f04bb37a05dc29d6"
+   "path": "assets/play-BX0WQaL0.js",
+   "bytes": 116574,
+   "sha256": "47ec5b77281257f799139cddb62dd161e3755ed9d2f2e33736f6b314fd497426"
   },
   {
    "path": "coi-register.js",
@@ -86,12 +86,12 @@
   {
    "path": "game/forgotten-crypt.json",
    "bytes": 1179,
-   "sha256": "9ad030c734dfc194cea06213b63d8a5fcd4534003ddd5cefb601704c86984282"
+   "sha256": "4c0eda24b8032c9b25023697589cac726b56d65df72b594879bbf3d7e229433b"
   },
   {
    "path": "game/forgotten-crypt.pk3",
-   "bytes": 3809867,
-   "sha256": "73478ad4e936233b09c839a6f0650c67623f879247ed61a491d320a5399428e2"
+   "bytes": 4014851,
+   "sha256": "1c024a6f59d32e71065d9dcbaf7444414f9d31d425a804aae27f2808df4f0c25"
   },
   {
    "path": "icons/apple-touch-icon.png",
@@ -151,7 +151,7 @@
   {
    "path": "play.html",
    "bytes": 13283,
-   "sha256": "c164ea00c6c0db2ee0fe24fb6d1291d045490c42d269d9bbd2780d8eead71a0d"
+   "sha256": "39517e7a45821e139b80310a128ed7d8b149d566964bc9044ad67b5bdbd8ad9d"
   },
   {
    "path": "play.webmanifest",
@@ -162,6 +162,11 @@
    "path": "ui/attack.png",
    "bytes": 6822,
    "sha256": "c4dcd992513b6540c9b140d0f77f36a3fc0104fed680f1984c2cc9429e85a61f"
+  },
+  {
+   "path": "ui/bag.png",
+   "bytes": 712,
+   "sha256": "1a5334f5b749b2737b4d30c10f23fd34a1feb5e7a9115cc1e87e2b3c3bf6478b"
   },
   {
    "path": "ui/block.png",
@@ -225,8 +230,8 @@
   },
   {
    "path": "ui/touch-ui.json",
-   "bytes": 5232,
-   "sha256": "1c5e3684608aa84a8e5b00c1b178e32056f1f9a2ba19027d526adecca5626787"
+   "bytes": 5585,
+   "sha256": "e7d11555c2ff5ec29f921e1916dc69f2ab45fcada2b33df0c8460cc8ce24ab77"
   },
   {
    "path": "ui/use.png",

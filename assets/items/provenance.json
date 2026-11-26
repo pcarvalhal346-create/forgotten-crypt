@@ -1,0 +1,1059 @@
+{
+ "generator": "scripts/import-item-assets.mjs",
+ "sources": {
+  "7soul1": {
+   "page": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "file": "https://opengameart.org/sites/default/files/496_RPG_icons.zip",
+   "sha256": "82167b463d20fdc2c0cb641e061503bb77816558087270e50eb66ad34cf75658",
+   "author": "Henrique Lazarini (7Soul1)",
+   "license": "CC0 1.0"
+  },
+  "oga-dark": {
+   "page": "https://opengameart.org/content/dark-fantasy-item-sprites",
+   "author": "ETTiNGRiNDER",
+   "license": "CC0 1.0",
+   "sheet": "public/assets/oga/dark-fantasy-items/sheet.png"
+  }
+ },
+ "icons": {
+  "armor_leather": {
+   "file": "public/assets/items/icons/armor_leather.png",
+   "size": [
+    25,
+    21
+   ],
+   "sha256": "b4e0c27255aa223a",
+   "set": "Dark Fantasy item sprites",
+   "author": "ETTiNGRiNDER",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/dark-fantasy-item-sprites",
+   "original": "public/assets/oga/dark-fantasy-items/sheet.png [7, 15, 25, 21]"
+  },
+  "armor_hide": {
+   "file": "public/assets/items/icons/armor_hide.png",
+   "size": [
+    25,
+    19
+   ],
+   "sha256": "fde42a1b8f5b4288",
+   "set": "Dark Fantasy item sprites",
+   "author": "ETTiNGRiNDER",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/dark-fantasy-item-sprites",
+   "original": "public/assets/oga/dark-fantasy-items/sheet.png [7, 51, 25, 19]"
+  },
+  "armor_iron": {
+   "file": "public/assets/items/icons/armor_iron.png",
+   "size": [
+    29,
+    30
+   ],
+   "sha256": "ddc3a1a311b9e100",
+   "set": "Dark Fantasy item sprites",
+   "author": "ETTiNGRiNDER",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/dark-fantasy-item-sprites",
+   "original": "public/assets/oga/dark-fantasy-items/sheet.png [35, 6, 29, 30]"
+  },
+  "armor_mail": {
+   "file": "public/assets/items/icons/armor_mail.png",
+   "size": [
+    29,
+    28
+   ],
+   "sha256": "deb54d5484de7a72",
+   "set": "Dark Fantasy item sprites",
+   "author": "ETTiNGRiNDER",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/dark-fantasy-item-sprites",
+   "original": "public/assets/oga/dark-fantasy-items/sheet.png [35, 42, 29, 28]"
+  },
+  "armor_gilded": {
+   "file": "public/assets/items/icons/armor_gilded.png",
+   "size": [
+    27,
+    34
+   ],
+   "sha256": "5f4e932716bcb77e",
+   "set": "Dark Fantasy item sprites",
+   "author": "ETTiNGRiNDER",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/dark-fantasy-item-sprites",
+   "original": "public/assets/oga/dark-fantasy-items/sheet.png [70, 2, 27, 34]"
+  },
+  "armor_wardplate": {
+   "file": "public/assets/items/icons/armor_wardplate.png",
+   "size": [
+    27,
+    32
+   ],
+   "sha256": "d0c29be489445990",
+   "set": "Dark Fantasy item sprites",
+   "author": "ETTiNGRiNDER",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/dark-fantasy-item-sprites",
+   "original": "public/assets/oga/dark-fantasy-items/sheet.png [70, 38, 27, 32]"
+  },
+  "armor_crimson": {
+   "file": "public/assets/items/icons/armor_crimson.png",
+   "size": [
+    27,
+    33
+   ],
+   "sha256": "5f71cfbc83fdb896",
+   "set": "Dark Fantasy item sprites",
+   "author": "ETTiNGRiNDER",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/dark-fantasy-item-sprites",
+   "original": "public/assets/oga/dark-fantasy-items/sheet.png [101, 2, 27, 33]"
+  },
+  "armor_ember": {
+   "file": "public/assets/items/icons/armor_ember.png",
+   "size": [
+    27,
+    33
+   ],
+   "sha256": "a1750936eb9d6e22",
+   "set": "Dark Fantasy item sprites",
+   "author": "ETTiNGRiNDER",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/dark-fantasy-item-sprites",
+   "original": "public/assets/oga/dark-fantasy-items/sheet.png [102, 37, 27, 33]"
+  },
+  "armor_bone": {
+   "file": "public/assets/items/icons/armor_bone.png",
+   "size": [
+    29,
+    31
+   ],
+   "sha256": "dc928c0b9710c410",
+   "set": "Blasphemer (retro atlas)",
+   "author": "Blasphemer contributors (see public/assets/retro/manifest.json)",
+   "license": "BSD-3-Clause",
+   "url": "https://github.com/Blasphemer/blasphemer",
+   "original": "atlas items:SHLDA0"
+  },
+  "robe_ashen": {
+   "file": "public/assets/items/icons/robe_ashen.png",
+   "size": [
+    32,
+    30
+   ],
+   "sha256": "55fb0b4a7fd6cf48",
+   "set": "496 pixel art icons for medieval/fantasy RPG",
+   "author": "Henrique Lazarini (7Soul1)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "496_RPG_icons.zip/A_Clothing02.png",
+   "adapted": "tinted variant of robe_plain"
+  },
+  "robe_plain": {
+   "file": "public/assets/items/icons/robe_plain.png",
+   "size": [
+    32,
+    30
+   ],
+   "sha256": "21a818cdfd970900",
+   "set": "496 pixel art icons for medieval/fantasy RPG",
+   "author": "Henrique Lazarini (7Soul1)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "496_RPG_icons.zip/A_Clothing02.png"
+  },
+  "crown_ashen": {
+   "file": "public/assets/items/icons/crown_ashen.png",
+   "size": [
+    27,
+    22
+   ],
+   "sha256": "98515f15f87af345",
+   "set": "496 pixel art icons for medieval/fantasy RPG",
+   "author": "Henrique Lazarini (7Soul1)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "496_RPG_icons.zip/C_Elm01.png",
+   "adapted": "tinted variant of helm_bronze"
+  },
+  "shield_round": {
+   "file": "public/assets/items/icons/shield_round.png",
+   "size": [
+    16,
+    16
+   ],
+   "sha256": "3585cf3ee79b0a8d",
+   "set": "Dark Fantasy item sprites",
+   "author": "ETTiNGRiNDER",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/dark-fantasy-item-sprites",
+   "original": "public/assets/oga/dark-fantasy-items/sheet.png [11, 75, 16, 16]"
+  },
+  "shield_kite": {
+   "file": "public/assets/items/icons/shield_kite.png",
+   "size": [
+    12,
+    18
+   ],
+   "sha256": "8e892057aff9f21d",
+   "set": "Dark Fantasy item sprites",
+   "author": "ETTiNGRiNDER",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/dark-fantasy-item-sprites",
+   "original": "public/assets/oga/dark-fantasy-items/sheet.png [44, 76, 12, 18]"
+  },
+  "shield_banner": {
+   "file": "public/assets/items/icons/shield_banner.png",
+   "size": [
+    16,
+    22
+   ],
+   "sha256": "da7e02b1aa7a551a",
+   "set": "Dark Fantasy item sprites",
+   "author": "ETTiNGRiNDER",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/dark-fantasy-item-sprites",
+   "original": "public/assets/oga/dark-fantasy-items/sheet.png [75, 74, 16, 22]"
+  },
+  "shield_gilded": {
+   "file": "public/assets/items/icons/shield_gilded.png",
+   "size": [
+    17,
+    25
+   ],
+   "sha256": "728b2bffd1ac9581",
+   "set": "Dark Fantasy item sprites",
+   "author": "ETTiNGRiNDER",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/dark-fantasy-item-sprites",
+   "original": "public/assets/oga/dark-fantasy-items/sheet.png [107, 73, 17, 25]"
+  },
+  "helm_bronze": {
+   "file": "public/assets/items/icons/helm_bronze.png",
+   "size": [
+    27,
+    22
+   ],
+   "sha256": "4edd1af727ec97c6",
+   "set": "496 pixel art icons for medieval/fantasy RPG",
+   "author": "Henrique Lazarini (7Soul1)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "496_RPG_icons.zip/C_Elm01.png"
+  },
+  "helm_steel": {
+   "file": "public/assets/items/icons/helm_steel.png",
+   "size": [
+    26,
+    33
+   ],
+   "sha256": "f780bd1f981c8dc8",
+   "set": "496 pixel art icons for medieval/fantasy RPG",
+   "author": "Henrique Lazarini (7Soul1)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "496_RPG_icons.zip/C_Elm03.png"
+  },
+  "helm_great": {
+   "file": "public/assets/items/icons/helm_great.png",
+   "size": [
+    31,
+    32
+   ],
+   "sha256": "df99b65db8a62301",
+   "set": "496 pixel art icons for medieval/fantasy RPG",
+   "author": "Henrique Lazarini (7Soul1)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "496_RPG_icons.zip/C_Elm04.png"
+  },
+  "mask_tribal": {
+   "file": "public/assets/items/icons/mask_tribal.png",
+   "size": [
+    24,
+    18
+   ],
+   "sha256": "f9c5509049de0ae9",
+   "set": "Dark Fantasy item sprites",
+   "author": "ETTiNGRiNDER",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/dark-fantasy-item-sprites",
+   "original": "public/assets/oga/dark-fantasy-items/sheet.png [186, 32, 24, 18]"
+  },
+  "mask_horned": {
+   "file": "public/assets/items/icons/mask_horned.png",
+   "size": [
+    25,
+    24
+   ],
+   "sha256": "0589a655c21c221b",
+   "set": "Dark Fantasy item sprites",
+   "author": "ETTiNGRiNDER",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/dark-fantasy-item-sprites",
+   "original": "public/assets/oga/dark-fantasy-items/sheet.png [186, 56, 25, 24]"
+  },
+  "gloves_cloth": {
+   "file": "public/assets/items/icons/gloves_cloth.png",
+   "size": [
+    28,
+    28
+   ],
+   "sha256": "ca3e5c56549d8883",
+   "set": "496 pixel art icons for medieval/fantasy RPG",
+   "author": "Henrique Lazarini (7Soul1)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "496_RPG_icons.zip/W_Fist001.png"
+  },
+  "gloves_studded": {
+   "file": "public/assets/items/icons/gloves_studded.png",
+   "size": [
+    31,
+    28
+   ],
+   "sha256": "41683a5614ce2137",
+   "set": "496 pixel art icons for medieval/fantasy RPG",
+   "author": "Henrique Lazarini (7Soul1)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "496_RPG_icons.zip/W_Fist003.png"
+  },
+  "gloves_plated": {
+   "file": "public/assets/items/icons/gloves_plated.png",
+   "size": [
+    28,
+    28
+   ],
+   "sha256": "1afed19efc3c0e6e",
+   "set": "496 pixel art icons for medieval/fantasy RPG",
+   "author": "Henrique Lazarini (7Soul1)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "496_RPG_icons.zip/W_Fist005.png"
+  },
+  "gloves_warden": {
+   "file": "public/assets/items/icons/gloves_warden.png",
+   "size": [
+    28,
+    28
+   ],
+   "sha256": "808ce5b65e243130",
+   "set": "496 pixel art icons for medieval/fantasy RPG",
+   "author": "Henrique Lazarini (7Soul1)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "496_RPG_icons.zip/W_Fist005.png",
+   "adapted": "tinted variant of gloves_plated"
+  },
+  "boots_iron": {
+   "file": "public/assets/items/icons/boots_iron.png",
+   "size": [
+    20,
+    17
+   ],
+   "sha256": "eb978d287ac215cf",
+   "set": "Dark Fantasy item sprites",
+   "author": "ETTiNGRiNDER",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/dark-fantasy-item-sprites",
+   "original": "public/assets/oga/dark-fantasy-items/sheet.png [5, 101, 20, 17]"
+  },
+  "boots_leather": {
+   "file": "public/assets/items/icons/boots_leather.png",
+   "size": [
+    32,
+    26
+   ],
+   "sha256": "d027444b882b4c7d",
+   "set": "496 pixel art icons for medieval/fantasy RPG",
+   "author": "Henrique Lazarini (7Soul1)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "496_RPG_icons.zip/A_Shoes01.png"
+  },
+  "boots_plated": {
+   "file": "public/assets/items/icons/boots_plated.png",
+   "size": [
+    33,
+    26
+   ],
+   "sha256": "abb41b8123b55322",
+   "set": "496 pixel art icons for medieval/fantasy RPG",
+   "author": "Henrique Lazarini (7Soul1)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "496_RPG_icons.zip/A_Shoes05.png"
+  },
+  "boots_warden": {
+   "file": "public/assets/items/icons/boots_warden.png",
+   "size": [
+    32,
+    26
+   ],
+   "sha256": "8c698c0dd418947f",
+   "set": "496 pixel art icons for medieval/fantasy RPG",
+   "author": "Henrique Lazarini (7Soul1)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "496_RPG_icons.zip/A_Shoes04.png"
+  },
+  "belt_leather": {
+   "file": "public/assets/items/icons/belt_leather.png",
+   "size": [
+    24,
+    10
+   ],
+   "sha256": "4aa2d0329ffae67e",
+   "set": "drawn by scripts/import-item-assets.mjs",
+   "author": "The Forgotten Crypt project",
+   "license": "CC0 1.0",
+   "url": "",
+   "original": "procedural"
+  },
+  "belt_studded": {
+   "file": "public/assets/items/icons/belt_studded.png",
+   "size": [
+    24,
+    10
+   ],
+   "sha256": "6bbf494c26eba511",
+   "set": "drawn by scripts/import-item-assets.mjs",
+   "author": "The Forgotten Crypt project",
+   "license": "CC0 1.0",
+   "url": "",
+   "original": "procedural"
+  },
+  "belt_chain": {
+   "file": "public/assets/items/icons/belt_chain.png",
+   "size": [
+    24,
+    10
+   ],
+   "sha256": "bf261b795f50e1c1",
+   "set": "drawn by scripts/import-item-assets.mjs",
+   "author": "The Forgotten Crypt project",
+   "license": "CC0 1.0",
+   "url": "",
+   "original": "procedural"
+  },
+  "ring_iron": {
+   "file": "public/assets/items/icons/ring_iron.png",
+   "size": [
+    24,
+    25
+   ],
+   "sha256": "987c46dfdabc9c05",
+   "set": "496 pixel art icons for medieval/fantasy RPG",
+   "author": "Henrique Lazarini (7Soul1)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "496_RPG_icons.zip/Ac_Ring01.png"
+  },
+  "ring_silver": {
+   "file": "public/assets/items/icons/ring_silver.png",
+   "size": [
+    27,
+    27
+   ],
+   "sha256": "87873e972f1df8e0",
+   "set": "496 pixel art icons for medieval/fantasy RPG",
+   "author": "Henrique Lazarini (7Soul1)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "496_RPG_icons.zip/Ac_Ring02.png"
+  },
+  "ring_ruby": {
+   "file": "public/assets/items/icons/ring_ruby.png",
+   "size": [
+    27,
+    27
+   ],
+   "sha256": "d56225923fad6a25",
+   "set": "composite",
+   "author": "Henrique Lazarini (7Soul1); ETTiNGRiNDER",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "ring_silver + gem_ruby",
+   "adapted": "gem set on the ring"
+  },
+  "ring_amethyst": {
+   "file": "public/assets/items/icons/ring_amethyst.png",
+   "size": [
+    24,
+    25
+   ],
+   "sha256": "13ce850e22f1c7bb",
+   "set": "composite",
+   "author": "Henrique Lazarini (7Soul1); ETTiNGRiNDER",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "ring_iron + gem_amethyst",
+   "adapted": "gem set on the ring"
+  },
+  "amulet_ankh": {
+   "file": "public/assets/items/icons/amulet_ankh.png",
+   "size": [
+    16,
+    21
+   ],
+   "sha256": "a787290233b0bcd1",
+   "set": "Dark Fantasy item sprites",
+   "author": "ETTiNGRiNDER",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/dark-fantasy-item-sprites",
+   "original": "public/assets/oga/dark-fantasy-items/sheet.png [8, 123, 16, 21]"
+  },
+  "amulet_ankh_dark": {
+   "file": "public/assets/items/icons/amulet_ankh_dark.png",
+   "size": [
+    16,
+    21
+   ],
+   "sha256": "34c9935946e69cb8",
+   "set": "Dark Fantasy item sprites",
+   "author": "ETTiNGRiNDER",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/dark-fantasy-item-sprites",
+   "original": "public/assets/oga/dark-fantasy-items/sheet.png [26, 123, 16, 21]"
+  },
+  "amulet_cross": {
+   "file": "public/assets/items/icons/amulet_cross.png",
+   "size": [
+    16,
+    21
+   ],
+   "sha256": "1af45850cf9d70ab",
+   "set": "Dark Fantasy item sprites",
+   "author": "ETTiNGRiNDER",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/dark-fantasy-item-sprites",
+   "original": "public/assets/oga/dark-fantasy-items/sheet.png [43, 123, 16, 21]"
+  },
+  "amulet_pendant": {
+   "file": "public/assets/items/icons/amulet_pendant.png",
+   "size": [
+    7,
+    15
+   ],
+   "sha256": "17ff848baa1070d1",
+   "set": "Dark Fantasy item sprites",
+   "author": "ETTiNGRiNDER",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/dark-fantasy-item-sprites",
+   "original": "public/assets/oga/dark-fantasy-items/sheet.png [170, 46, 7, 15]"
+  },
+  "amulet_heart": {
+   "file": "public/assets/items/icons/amulet_heart.png",
+   "size": [
+    27,
+    32
+   ],
+   "sha256": "19b4d4bc4e8a177a",
+   "set": "496 pixel art icons for medieval/fantasy RPG",
+   "author": "Henrique Lazarini (7Soul1)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "496_RPG_icons.zip/Ac_Necklace02.png"
+  },
+  "sword_iron": {
+   "file": "public/assets/items/icons/sword_iron.png",
+   "size": [
+    27,
+    27
+   ],
+   "sha256": "6dc0fa2ba3db2dcd",
+   "set": "496 pixel art icons for medieval/fantasy RPG",
+   "author": "Henrique Lazarini (7Soul1)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "496_RPG_icons.zip/W_Sword001.png"
+  },
+  "sword_steel": {
+   "file": "public/assets/items/icons/sword_steel.png",
+   "size": [
+    15,
+    44
+   ],
+   "sha256": "bc38d7bcced4399b",
+   "set": "Dark Fantasy item sprites",
+   "author": "ETTiNGRiNDER",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/dark-fantasy-item-sprites",
+   "original": "public/assets/oga/dark-fantasy-items/sheet.png [181, 101, 15, 44]"
+  },
+  "sword_crimson": {
+   "file": "public/assets/items/icons/sword_crimson.png",
+   "size": [
+    19,
+    43
+   ],
+   "sha256": "bf73ff43b3c5a22d",
+   "set": "Dark Fantasy item sprites",
+   "author": "ETTiNGRiNDER",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/dark-fantasy-item-sprites",
+   "original": "public/assets/oga/dark-fantasy-items/sheet.png [160, 102, 19, 43]"
+  },
+  "sword_gold": {
+   "file": "public/assets/items/icons/sword_gold.png",
+   "size": [
+    34,
+    34
+   ],
+   "sha256": "e25a991827325c06",
+   "set": "496 pixel art icons for medieval/fantasy RPG",
+   "author": "Henrique Lazarini (7Soul1)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "496_RPG_icons.zip/W_Gold_Sword.png"
+  },
+  "axe_hand": {
+   "file": "public/assets/items/icons/axe_hand.png",
+   "size": [
+    32,
+    30
+   ],
+   "sha256": "8a7a018c115e7c14",
+   "set": "496 pixel art icons for medieval/fantasy RPG",
+   "author": "Henrique Lazarini (7Soul1)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "496_RPG_icons.zip/W_Axe001.png"
+  },
+  "axe_barrow": {
+   "file": "public/assets/items/icons/axe_barrow.png",
+   "size": [
+    16,
+    64
+   ],
+   "sha256": "8a75660a50ac9960",
+   "set": "Blasphemer (retro atlas)",
+   "author": "Blasphemer contributors (see public/assets/retro/manifest.json)",
+   "license": "BSD-3-Clause",
+   "url": "https://github.com/Blasphemer/blasphemer",
+   "original": "atlas items:WFAXA0"
+  },
+  "axe_bearded": {
+   "file": "public/assets/items/icons/axe_bearded.png",
+   "size": [
+    31,
+    34
+   ],
+   "sha256": "62bcfb31f023acec",
+   "set": "496 pixel art icons for medieval/fantasy RPG",
+   "author": "Henrique Lazarini (7Soul1)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "496_RPG_icons.zip/W_Axe008.png"
+  },
+  "axe_great": {
+   "file": "public/assets/items/icons/axe_great.png",
+   "size": [
+    28,
+    33
+   ],
+   "sha256": "14bed5ec562ab59b",
+   "set": "496 pixel art icons for medieval/fantasy RPG",
+   "author": "Henrique Lazarini (7Soul1)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "496_RPG_icons.zip/W_Axe013.png"
+  },
+  "dagger_iron": {
+   "file": "public/assets/items/icons/dagger_iron.png",
+   "size": [
+    19,
+    19
+   ],
+   "sha256": "058ee8bc471e6843",
+   "set": "496 pixel art icons for medieval/fantasy RPG",
+   "author": "Henrique Lazarini (7Soul1)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "496_RPG_icons.zip/W_Dagger001.png"
+  },
+  "dagger_barbed": {
+   "file": "public/assets/items/icons/dagger_barbed.png",
+   "size": [
+    25,
+    27
+   ],
+   "sha256": "ff3884ba815d162f",
+   "set": "496 pixel art icons for medieval/fantasy RPG",
+   "author": "Henrique Lazarini (7Soul1)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "496_RPG_icons.zip/W_Dagger005.png"
+  },
+  "dagger_gold": {
+   "file": "public/assets/items/icons/dagger_gold.png",
+   "size": [
+    23,
+    25
+   ],
+   "sha256": "d66e6528882f1887",
+   "set": "496 pixel art icons for medieval/fantasy RPG",
+   "author": "Henrique Lazarini (7Soul1)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "496_RPG_icons.zip/W_Gold_Dagger.png"
+  },
+  "crossbow_light": {
+   "file": "public/assets/items/icons/crossbow_light.png",
+   "size": [
+    42,
+    38
+   ],
+   "sha256": "1cb347b0a872ec29",
+   "set": "Blasphemer (retro atlas)",
+   "author": "Blasphemer contributors (see public/assets/retro/manifest.json)",
+   "license": "BSD-3-Clause",
+   "url": "https://github.com/Blasphemer/blasphemer",
+   "original": "atlas items:WBOWA0"
+  },
+  "crossbow_heavy": {
+   "file": "public/assets/items/icons/crossbow_heavy.png",
+   "size": [
+    42,
+    37
+   ],
+   "sha256": "f78c8e412516d5cc",
+   "set": "Dark Fantasy item sprites",
+   "author": "ETTiNGRiNDER",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/dark-fantasy-item-sprites",
+   "original": "public/assets/oga/dark-fantasy-items/sheet.png [199, 108, 42, 37]"
+  },
+  "staff_wand": {
+   "file": "public/assets/items/icons/staff_wand.png",
+   "size": [
+    21,
+    45
+   ],
+   "sha256": "4ea74f17af767c95",
+   "set": "Blasphemer (retro atlas)",
+   "author": "Blasphemer contributors (see public/assets/retro/manifest.json)",
+   "license": "BSD-3-Clause",
+   "url": "https://github.com/Blasphemer/blasphemer",
+   "original": "atlas items:WBLSA0"
+  },
+  "staff_blue": {
+   "file": "public/assets/items/icons/staff_blue.png",
+   "size": [
+    15,
+    35
+   ],
+   "sha256": "d43ec2f767b2bbb5",
+   "set": "Dark Fantasy item sprites",
+   "author": "ETTiNGRiNDER",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/dark-fantasy-item-sprites",
+   "original": "public/assets/oga/dark-fantasy-items/sheet.png [83, 107, 15, 35]"
+  },
+  "staff_sceptre": {
+   "file": "public/assets/items/icons/staff_sceptre.png",
+   "size": [
+    15,
+    34
+   ],
+   "sha256": "dadbdfed0c3200d5",
+   "set": "Dark Fantasy item sprites",
+   "author": "ETTiNGRiNDER",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/dark-fantasy-item-sprites",
+   "original": "public/assets/oga/dark-fantasy-items/sheet.png [102, 108, 15, 34]"
+  },
+  "staff_batwing": {
+   "file": "public/assets/items/icons/staff_batwing.png",
+   "size": [
+    35,
+    45
+   ],
+   "sha256": "05d433d883bc948e",
+   "set": "Dark Fantasy item sprites",
+   "author": "ETTiNGRiNDER",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/dark-fantasy-item-sprites",
+   "original": "public/assets/oga/dark-fantasy-items/sheet.png [121, 102, 35, 45]"
+  },
+  "potion_health_minor": {
+   "file": "public/assets/items/icons/potion_health_minor.png",
+   "size": [
+    8,
+    15
+   ],
+   "sha256": "783630f3ac71ff2b",
+   "set": "Blasphemer (retro atlas)",
+   "author": "Blasphemer contributors (see public/assets/retro/manifest.json)",
+   "license": "BSD-3-Clause",
+   "url": "https://github.com/Blasphemer/blasphemer",
+   "original": "atlas items:PTN1A0"
+  },
+  "potion_health": {
+   "file": "public/assets/items/icons/potion_health.png",
+   "size": [
+    15,
+    20
+   ],
+   "sha256": "88102fad8428d381",
+   "set": "Blasphemer (retro atlas)",
+   "author": "Blasphemer contributors (see public/assets/retro/manifest.json)",
+   "license": "BSD-3-Clause",
+   "url": "https://github.com/Blasphemer/blasphemer",
+   "original": "atlas items:PTN2A0"
+  },
+  "potion_health_greater": {
+   "file": "public/assets/items/icons/potion_health_greater.png",
+   "size": [
+    21,
+    29
+   ],
+   "sha256": "a76c5078cbcab3f1",
+   "set": "496 pixel art icons for medieval/fantasy RPG",
+   "author": "Henrique Lazarini (7Soul1)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "496_RPG_icons.zip/P_Red01.png"
+  },
+  "potion_mana_minor": {
+   "file": "public/assets/items/icons/potion_mana_minor.png",
+   "size": [
+    13,
+    28
+   ],
+   "sha256": "986756fd273382f8",
+   "set": "496 pixel art icons for medieval/fantasy RPG",
+   "author": "Henrique Lazarini (7Soul1)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "496_RPG_icons.zip/P_Blue03.png"
+  },
+  "potion_mana": {
+   "file": "public/assets/items/icons/potion_mana.png",
+   "size": [
+    21,
+    29
+   ],
+   "sha256": "7b614aa06e48cfe4",
+   "set": "496 pixel art icons for medieval/fantasy RPG",
+   "author": "Henrique Lazarini (7Soul1)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "496_RPG_icons.zip/P_Blue01.png"
+  },
+  "potion_mana_greater": {
+   "file": "public/assets/items/icons/potion_mana_greater.png",
+   "size": [
+    11,
+    29
+   ],
+   "sha256": "80f3827b3333b2af",
+   "set": "496 pixel art icons for medieval/fantasy RPG",
+   "author": "Henrique Lazarini (7Soul1)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "496_RPG_icons.zip/P_Blue02.png"
+  },
+  "potion_antidote": {
+   "file": "public/assets/items/icons/potion_antidote.png",
+   "size": [
+    11,
+    15
+   ],
+   "sha256": "14b54a4f4303b401",
+   "set": "Blasphemer (retro atlas)",
+   "author": "Blasphemer contributors (see public/assets/retro/manifest.json)",
+   "license": "BSD-3-Clause",
+   "url": "https://github.com/Blasphemer/blasphemer",
+   "original": "atlas items:BON1A0"
+  },
+  "potion_resist_fire": {
+   "file": "public/assets/items/icons/potion_resist_fire.png",
+   "size": [
+    21,
+    29
+   ],
+   "sha256": "f9c946c746d213ca",
+   "set": "496 pixel art icons for medieval/fantasy RPG",
+   "author": "Henrique Lazarini (7Soul1)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "496_RPG_icons.zip/P_Yellow01.png"
+  },
+  "potion_resist_frost": {
+   "file": "public/assets/items/icons/potion_resist_frost.png",
+   "size": [
+    21,
+    29
+   ],
+   "sha256": "2e8dff6b12203503",
+   "set": "496 pixel art icons for medieval/fantasy RPG",
+   "author": "Henrique Lazarini (7Soul1)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "496_RPG_icons.zip/P_Yellow01.png",
+   "adapted": "tinted variant of potion_resist_fire"
+  },
+  "scroll_recall": {
+   "file": "public/assets/items/icons/scroll_recall.png",
+   "size": [
+    12,
+    16
+   ],
+   "sha256": "2ebbe22d51b0ab52",
+   "set": "Dark Fantasy item sprites",
+   "author": "ETTiNGRiNDER",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/dark-fantasy-item-sprites",
+   "original": "public/assets/oga/dark-fantasy-items/sheet.png [160, 5, 12, 16]"
+  },
+  "gold": {
+   "file": "public/assets/items/icons/gold.png",
+   "size": [
+    29,
+    29
+   ],
+   "sha256": "1b44067956d6ca65",
+   "set": "496 pixel art icons for medieval/fantasy RPG",
+   "author": "Henrique Lazarini (7Soul1)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "496_RPG_icons.zip/I_GoldCoin.png"
+  },
+  "chest_closed": {
+   "file": "public/assets/items/icons/chest_closed.png",
+   "size": [
+    28,
+    29
+   ],
+   "sha256": "8303e7b8105414ca",
+   "set": "496 pixel art icons for medieval/fantasy RPG",
+   "author": "Henrique Lazarini (7Soul1)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "496_RPG_icons.zip/I_Chest01.png"
+  },
+  "chest_open": {
+   "file": "public/assets/items/icons/chest_open.png",
+   "size": [
+    33,
+    31
+   ],
+   "sha256": "3382dd464a50178d",
+   "set": "496 pixel art icons for medieval/fantasy RPG",
+   "author": "Henrique Lazarini (7Soul1)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "496_RPG_icons.zip/I_Chest02.png"
+  },
+  "chest_iron_closed": {
+   "file": "public/assets/items/icons/chest_iron_closed.png",
+   "size": [
+    28,
+    29
+   ],
+   "sha256": "9ae5487ff4da10e4",
+   "set": "496 pixel art icons for medieval/fantasy RPG",
+   "author": "Henrique Lazarini (7Soul1)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "496_RPG_icons.zip/I_Chest01.png",
+   "adapted": "tinted variant of chest_closed"
+  },
+  "chest_iron_open": {
+   "file": "public/assets/items/icons/chest_iron_open.png",
+   "size": [
+    33,
+    31
+   ],
+   "sha256": "6ee840ef21e2a51c",
+   "set": "496 pixel art icons for medieval/fantasy RPG",
+   "author": "Henrique Lazarini (7Soul1)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "496_RPG_icons.zip/I_Chest02.png",
+   "adapted": "tinted variant of chest_open"
+  },
+  "chest_ancient_closed": {
+   "file": "public/assets/items/icons/chest_ancient_closed.png",
+   "size": [
+    28,
+    29
+   ],
+   "sha256": "2d66608c9bef01a0",
+   "set": "496 pixel art icons for medieval/fantasy RPG",
+   "author": "Henrique Lazarini (7Soul1)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "496_RPG_icons.zip/I_Chest01.png",
+   "adapted": "tinted variant of chest_closed"
+  },
+  "chest_ancient_open": {
+   "file": "public/assets/items/icons/chest_ancient_open.png",
+   "size": [
+    33,
+    31
+   ],
+   "sha256": "2305b20e54cd9341",
+   "set": "496 pixel art icons for medieval/fantasy RPG",
+   "author": "Henrique Lazarini (7Soul1)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "496_RPG_icons.zip/I_Chest02.png",
+   "adapted": "tinted variant of chest_open"
+  },
+  "chest_boss_closed": {
+   "file": "public/assets/items/icons/chest_boss_closed.png",
+   "size": [
+    28,
+    29
+   ],
+   "sha256": "e3011de4e303451e",
+   "set": "496 pixel art icons for medieval/fantasy RPG",
+   "author": "Henrique Lazarini (7Soul1)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "496_RPG_icons.zip/I_Chest01.png",
+   "adapted": "tinted variant of chest_closed"
+  },
+  "chest_boss_open": {
+   "file": "public/assets/items/icons/chest_boss_open.png",
+   "size": [
+    33,
+    31
+   ],
+   "sha256": "0f05f76753255ab6",
+   "set": "496 pixel art icons for medieval/fantasy RPG",
+   "author": "Henrique Lazarini (7Soul1)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+   "original": "496_RPG_icons.zip/I_Chest02.png",
+   "adapted": "tinted variant of chest_open"
+  },
+  "gem_ruby": {
+   "file": "public/assets/items/icons/gem_ruby.png",
+   "size": [
+    12,
+    15
+   ],
+   "sha256": "c76fc7aaa8b5ac9f",
+   "set": "Dark Fantasy item sprites",
+   "author": "ETTiNGRiNDER",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/dark-fantasy-item-sprites",
+   "original": "public/assets/oga/dark-fantasy-items/sheet.png [136, 65, 12, 15]"
+  },
+  "gem_amethyst": {
+   "file": "public/assets/items/icons/gem_amethyst.png",
+   "size": [
+    12,
+    15
+   ],
+   "sha256": "f1d946e7b29d5641",
+   "set": "Dark Fantasy item sprites",
+   "author": "ETTiNGRiNDER",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/dark-fantasy-item-sprites",
+   "original": "public/assets/oga/dark-fantasy-items/sheet.png [168, 65, 12, 15]"
+  }
+ }
+}
