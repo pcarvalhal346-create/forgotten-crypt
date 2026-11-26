@@ -1,0 +1,49 @@
+{
+  "comment": "Exact inputs of the UZDoom engine builds (WebAssembly and native). scripts/build-uzdoom.sh verifies these.",
+  "uzdoomWasm": {
+    "repo": "https://github.com/abootnet/uzdoom-wasm",
+    "commit": "5c2f1e155e3febe4cb7d1694d8b44bfa450df81e",
+    "engineVersion": "UZDoom 4.14.3",
+    "license": "GPL-3.0-or-later (engine); see the port's LICENSE and wadsrc*/static/license.md"
+  },
+  "emsdk": {
+    "repo": "https://github.com/emscripten-core/emsdk",
+    "commit": "a7c808831a666cc903fedb906c171a718cd97341",
+    "sdk": "3.1.74",
+    "note": "Emscripten 7.0.1 rejects the port's sources (std::atoi without <cstdlib>)"
+  },
+  "sdl2": {
+    "repo": "https://github.com/libsdl-org/SDL",
+    "tag": "release-2.32.10",
+    "commit": "5d249570393f7a37e037abf22cd6012a4cc56a71",
+    "note": "used as a local Emscripten port (EMCC_LOCAL_PORTS) because GitHub archive downloads are refused in the cloud environment"
+  },
+  "freedoom": {
+    "url": "https://github.com/freedoom/freedoom/releases/download/v0.13.0/freedoom-0.13.0.zip",
+    "zipSha256": "3f9b264f3e3ce503b4fb7f6bdcb1f419d93c7b546f4df3e874dd878db9688f59",
+    "freedoom1Sha256": "7323bcc168c5a45ff10749b339960e98314740a734c30d4b9f3337001f9e703d",
+    "freedoom2Sha256": "a8772e088847032510d97ba2312406a6998f21cbab44d4ff10696faa9c0ecd4b",
+    "license": "BSD-3-Clause"
+  },
+  "hostTools": {
+    "cmake": "3.28",
+    "ninja": "system",
+    "python": "3.13",
+    "nativeHelpers": "lemon and re2c built from the port's tools/ (it ships Windows .exe files only)",
+    "nativeRuntime": "Xvfb + Mesa for headless native validation (xvfb-run -a -s '-screen 0 640x480x24')"
+  },
+  "zmusic": {
+    "repo": "https://github.com/ZDoom/ZMusic",
+    "commit": "ab465775dbdd42f80d24da0388119d605c4e4d60",
+    "license": "GPL-3.0 / LGPL (see its licenses/)",
+    "note": "needed only by the native Linux build (the WebAssembly build uses the port's bundled music path)"
+  },
+  "patches": {
+    "dir": "engine/patches",
+    "applied": [
+      "0001-native-build-zipdir-target.patch",
+      "0002-web-virtual-axes-export.patch"
+    ],
+    "note": "applied with git apply on top of uzdoom-wasm; idempotent. 0002 adds the uzdoom_set_virtual_axes export (analog touch / gamepad input) \u2014 see ENGINE_BRIDGE_API.md"
+  }
+}

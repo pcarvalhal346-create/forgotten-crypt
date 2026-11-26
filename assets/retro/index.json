@@ -1,0 +1,586 @@
+{
+ "textures": {
+  "wall_crypt": {
+   "file": "textures/wall_crypt.png",
+   "width": 128,
+   "height": 128,
+   "frames": 1,
+   "alpha": false
+  },
+  "wall_crypt2": {
+   "file": "textures/wall_crypt2.png",
+   "width": 128,
+   "height": 128,
+   "frames": 1,
+   "alpha": false
+  },
+  "wall_dark": {
+   "file": "textures/wall_dark.png",
+   "width": 128,
+   "height": 128,
+   "frames": 1,
+   "alpha": false
+  },
+  "wall_dark2": {
+   "file": "textures/wall_dark2.png",
+   "width": 128,
+   "height": 128,
+   "frames": 1,
+   "alpha": false
+  },
+  "wall_stone": {
+   "file": "textures/wall_stone.png",
+   "width": 128,
+   "height": 128,
+   "frames": 1,
+   "alpha": false
+  },
+  "wall_brown": {
+   "file": "textures/wall_brown.png",
+   "width": 128,
+   "height": 128,
+   "frames": 1,
+   "alpha": false
+  },
+  "wall_brown2": {
+   "file": "textures/wall_brown2.png",
+   "width": 128,
+   "height": 128,
+   "frames": 1,
+   "alpha": false
+  },
+  "wall_grey": {
+   "file": "textures/wall_grey.png",
+   "width": 128,
+   "height": 128,
+   "frames": 1,
+   "alpha": false
+  },
+  "wall_moss": {
+   "file": "textures/wall_moss.png",
+   "width": 128,
+   "height": 128,
+   "frames": 1,
+   "alpha": false
+  },
+  "wall_rock": {
+   "file": "textures/wall_rock.png",
+   "width": 64,
+   "height": 128,
+   "frames": 1,
+   "alpha": false
+  },
+  "wall_marble": {
+   "file": "textures/wall_marble.png",
+   "width": 128,
+   "height": 128,
+   "frames": 1,
+   "alpha": false
+  },
+  "wall_marble2": {
+   "file": "textures/wall_marble2.png",
+   "width": 128,
+   "height": 128,
+   "frames": 1,
+   "alpha": false
+  },
+  "wall_abyss": {
+   "file": "textures/wall_abyss.png",
+   "width": 128,
+   "height": 128,
+   "frames": 1,
+   "alpha": false
+  },
+  "wall_abyss2": {
+   "file": "textures/wall_abyss2.png",
+   "width": 128,
+   "height": 128,
+   "frames": 1,
+   "alpha": false
+  },
+  "wall_skull": {
+   "file": "textures/wall_skull.png",
+   "width": 128,
+   "height": 128,
+   "frames": 1,
+   "alpha": false
+  },
+  "wall_face": {
+   "file": "textures/wall_face.png",
+   "width": 132,
+   "height": 136,
+   "frames": 1,
+   "alpha": false
+  },
+  "wall_stained": {
+   "file": "textures/wall_stained.png",
+   "width": 128,
+   "height": 128,
+   "frames": 1,
+   "alpha": true
+  },
+  "wall_lava": {
+   "file": "textures/wall_lava.png",
+   "width": 64,
+   "height": 128,
+   "frames": 3,
+   "alpha": false
+  },
+  "wall_water": {
+   "file": "textures/wall_water.png",
+   "width": 64,
+   "height": 128,
+   "frames": 3,
+   "alpha": false
+  },
+  "door_wood": {
+   "file": "textures/door_wood.png",
+   "width": 64,
+   "height": 128,
+   "frames": 1,
+   "alpha": false
+  },
+  "door_key": {
+   "file": "textures/door_key.png",
+   "width": 64,
+   "height": 128,
+   "frames": 1,
+   "alpha": false
+  },
+  "door_key2": {
+   "file": "textures/door_key2.png",
+   "width": 64,
+   "height": 128,
+   "frames": 1,
+   "alpha": false
+  },
+  "gate": {
+   "file": "textures/gate.png",
+   "width": 64,
+   "height": 128,
+   "frames": 1,
+   "alpha": true
+  },
+  "bars": {
+   "file": "textures/bars.png",
+   "width": 128,
+   "height": 128,
+   "frames": 1,
+   "alpha": true
+  },
+  "bars2": {
+   "file": "textures/bars2.png",
+   "width": 64,
+   "height": 64,
+   "frames": 1,
+   "alpha": true
+  },
+  "fence": {
+   "file": "textures/fence.png",
+   "width": 64,
+   "height": 48,
+   "frames": 1,
+   "alpha": true
+  },
+  "spikes": {
+   "file": "textures/spikes.png",
+   "width": 64,
+   "height": 48,
+   "frames": 1,
+   "alpha": true
+  },
+  "web": {
+   "file": "textures/web.png",
+   "width": 32,
+   "height": 34,
+   "frames": 1,
+   "alpha": true
+  },
+  "banner_red": {
+   "file": "textures/banner_red.png",
+   "width": 51,
+   "height": 110,
+   "frames": 1,
+   "alpha": true
+  },
+  "banner_blue": {
+   "file": "textures/banner_blue.png",
+   "width": 51,
+   "height": 110,
+   "frames": 1,
+   "alpha": true
+  },
+  "banner_ritual": {
+   "file": "textures/banner_ritual.png",
+   "width": 64,
+   "height": 47,
+   "frames": 1,
+   "alpha": false
+  },
+  "plaque": {
+   "file": "textures/plaque.png",
+   "width": 64,
+   "height": 48,
+   "frames": 1,
+   "alpha": false
+  },
+  "gore": {
+   "file": "textures/gore.png",
+   "width": 64,
+   "height": 64,
+   "frames": 1,
+   "alpha": true
+  },
+  "wood": {
+   "file": "textures/wood.png",
+   "width": 128,
+   "height": 128,
+   "frames": 1,
+   "alpha": false
+  },
+  "crate": {
+   "file": "textures/crate.png",
+   "width": 64,
+   "height": 128,
+   "frames": 1,
+   "alpha": false
+  },
+  "chest_iron": {
+   "file": "textures/chest_iron.png",
+   "width": 64,
+   "height": 64,
+   "frames": 1,
+   "alpha": false
+  },
+  "chest_gold": {
+   "file": "textures/chest_gold.png",
+   "width": 64,
+   "height": 64,
+   "frames": 1,
+   "alpha": false
+  },
+  "chest_ancient": {
+   "file": "textures/chest_ancient.png",
+   "width": 128,
+   "height": 128,
+   "frames": 1,
+   "alpha": false
+  },
+  "chest_cursed": {
+   "file": "textures/chest_cursed.png",
+   "width": 64,
+   "height": 64,
+   "frames": 1,
+   "alpha": false
+  },
+  "floor_crypt": {
+   "file": "textures/floor_crypt.png",
+   "width": 64,
+   "height": 64,
+   "frames": 1,
+   "alpha": false
+  },
+  "floor_tiles": {
+   "file": "textures/floor_tiles.png",
+   "width": 64,
+   "height": 64,
+   "frames": 1,
+   "alpha": false
+  },
+  "floor_dark": {
+   "file": "textures/floor_dark.png",
+   "width": 64,
+   "height": 64,
+   "frames": 1,
+   "alpha": false
+  },
+  "floor_brown": {
+   "file": "textures/floor_brown.png",
+   "width": 64,
+   "height": 64,
+   "frames": 1,
+   "alpha": false
+  },
+  "floor_grey": {
+   "file": "textures/floor_grey.png",
+   "width": 64,
+   "height": 64,
+   "frames": 1,
+   "alpha": false
+  },
+  "floor_moss": {
+   "file": "textures/floor_moss.png",
+   "width": 64,
+   "height": 64,
+   "frames": 1,
+   "alpha": false
+  },
+  "floor_marble": {
+   "file": "textures/floor_marble.png",
+   "width": 64,
+   "height": 64,
+   "frames": 1,
+   "alpha": false
+  },
+  "floor_abyss": {
+   "file": "textures/floor_abyss.png",
+   "width": 64,
+   "height": 64,
+   "frames": 1,
+   "alpha": false
+  },
+  "floor_dirt": {
+   "file": "textures/floor_dirt.png",
+   "width": 64,
+   "height": 64,
+   "frames": 1,
+   "alpha": false
+  },
+  "floor_bones": {
+   "file": "textures/floor_bones.png",
+   "width": 64,
+   "height": 64,
+   "frames": 1,
+   "alpha": false
+  },
+  "floor_penta": {
+   "file": "textures/floor_penta.png",
+   "width": 64,
+   "height": 64,
+   "frames": 1,
+   "alpha": false
+  },
+  "floor_grate": {
+   "file": "textures/floor_grate.png",
+   "width": 64,
+   "height": 64,
+   "frames": 1,
+   "alpha": false
+  },
+  "floor_blood": {
+   "file": "textures/floor_blood.png",
+   "width": 64,
+   "height": 64,
+   "frames": 1,
+   "alpha": false
+  },
+  "ceil_rock": {
+   "file": "textures/ceil_rock.png",
+   "width": 64,
+   "height": 64,
+   "frames": 1,
+   "alpha": false
+  },
+  "ceil_wood": {
+   "file": "textures/ceil_wood.png",
+   "width": 64,
+   "height": 64,
+   "frames": 1,
+   "alpha": false
+  },
+  "ceil_dark": {
+   "file": "textures/ceil_dark.png",
+   "width": 64,
+   "height": 64,
+   "frames": 1,
+   "alpha": false
+  },
+  "ceil_marble": {
+   "file": "textures/ceil_marble.png",
+   "width": 64,
+   "height": 64,
+   "frames": 1,
+   "alpha": false
+  },
+  "chest_top": {
+   "file": "textures/chest_top.png",
+   "width": 64,
+   "height": 64,
+   "frames": 1,
+   "alpha": false
+  },
+  "lava": {
+   "file": "textures/lava.png",
+   "width": 64,
+   "height": 64,
+   "frames": 4,
+   "alpha": false
+  },
+  "water": {
+   "file": "textures/water.png",
+   "width": 64,
+   "height": 64,
+   "frames": 3,
+   "alpha": false
+  }
+ },
+ "sounds": {
+  "r_skel_sight": "sounds/r_skel_sight",
+  "r_skel_attack": "sounds/r_skel_attack",
+  "r_skel_pain": "sounds/r_skel_pain",
+  "r_skel_death": "sounds/r_skel_death",
+  "r_warrior_sight": "sounds/r_warrior_sight",
+  "r_warrior_act": "sounds/r_warrior_act",
+  "r_warrior_pain": "sounds/r_warrior_pain",
+  "r_warrior_death": "sounds/r_warrior_death",
+  "r_claw_sight": "sounds/r_claw_sight",
+  "r_claw_attack": "sounds/r_claw_attack",
+  "r_claw_pain": "sounds/r_claw_pain",
+  "r_claw_death": "sounds/r_claw_death",
+  "r_priest_sight": "sounds/r_priest_sight",
+  "r_priest_attack": "sounds/r_priest_attack",
+  "r_priest_pain": "sounds/r_priest_pain",
+  "r_priest_death": "sounds/r_priest_death",
+  "r_boss_sight": "sounds/r_boss_sight",
+  "r_boss_attack": "sounds/r_boss_attack",
+  "r_boss_pain": "sounds/r_boss_pain",
+  "r_boss_death": "sounds/r_boss_death",
+  "r_boss_slam": "sounds/r_boss_slam",
+  "r_bolt_fire": "sounds/r_bolt_fire",
+  "r_bolt_hit": "sounds/r_bolt_hit",
+  "r_gaunt_hit": "sounds/r_gaunt_hit",
+  "r_gaunt_crack": "sounds/r_gaunt_crack",
+  "r_gaunt_power": "sounds/r_gaunt_power",
+  "r_gore": "sounds/r_gore",
+  "r_slop": "sounds/r_slop",
+  "r_glass": "sounds/r_glass",
+  "r_player_pain": "sounds/r_player_pain",
+  "r_player_death": "sounds/r_player_death",
+  "r_door_open": "sounds/r_door_open",
+  "r_door_close": "sounds/r_door_close",
+  "r_stone_move": "sounds/r_stone_move",
+  "r_switch": "sounds/r_switch",
+  "r_item": "sounds/r_item",
+  "r_key": "sounds/r_key",
+  "r_artifact": "sounds/r_artifact",
+  "r_drink": "sounds/r_drink",
+  "r_weapon": "sounds/r_weapon",
+  "r_teleport": "sounds/r_teleport",
+  "r_bow_shoot": "sounds/r_bow_shoot",
+  "r_claw_shoot": "sounds/r_claw_shoot",
+  "r_claw_hit": "sounds/r_claw_hit",
+  "r_fire_shoot": "sounds/r_fire_shoot",
+  "r_fire_hit": "sounds/r_fire_hit",
+  "r_lob_shoot": "sounds/r_lob_shoot",
+  "r_lob_hit": "sounds/r_lob_hit",
+  "r_chest_open": "sounds/r_chest_open",
+  "r_chest_stop": "sounds/r_chest_stop",
+  "r_ping": "sounds/r_ping",
+  "r_axe": "sounds/r_axe",
+  "r_sword": "sounds/r_sword",
+  "r_heavy_hit": "sounds/r_heavy_hit",
+  "r_impact": "sounds/r_impact",
+  "r_steel": "sounds/r_steel",
+  "r_cent_sight": "sounds/r_cent_sight",
+  "r_cent_pain": "sounds/r_cent_pain",
+  "r_cent_death": "sounds/r_cent_death",
+  "r_respawn": "sounds/r_respawn",
+  "r_burn": "sounds/r_burn",
+  "r_wind": "sounds/r_wind",
+  "r_waterfall": "sounds/r_waterfall",
+  "r_amb1": "sounds/r_amb1",
+  "r_amb2": "sounds/r_amb2",
+  "r_amb3": "sounds/r_amb3",
+  "r_amb4": "sounds/r_amb4",
+  "r_amb5": "sounds/r_amb5",
+  "r_amb6": "sounds/r_amb6"
+ },
+ "atlases": {
+  "skeleton": {
+   "image": "atlases/skeleton.png",
+   "json": "atlases/skeleton.json",
+   "frames": 76,
+   "size": "1024×512"
+  },
+  "warrior": {
+   "image": "atlases/warrior.png",
+   "json": "atlases/warrior.json",
+   "frames": 69,
+   "size": "512×512"
+  },
+  "clawfiend": {
+   "image": "atlases/clawfiend.png",
+   "json": "atlases/clawfiend.json",
+   "frames": 47,
+   "size": "1024×512"
+  },
+  "priest": {
+   "image": "atlases/priest.png",
+   "json": "atlases/priest.json",
+   "frames": 65,
+   "size": "512×512"
+  },
+  "warden": {
+   "image": "atlases/warden.png",
+   "json": "atlases/warden.json",
+   "frames": 103,
+   "size": "2048×1024"
+  },
+  "weapons": {
+   "image": "atlases/weapons.png",
+   "json": "atlases/weapons.json",
+   "frames": 41,
+   "size": "2048×1024"
+  },
+  "weapons2": {
+   "image": "atlases/weapons2.png",
+   "json": "atlases/weapons2.json",
+   "frames": 26,
+   "size": "1024×512"
+  },
+  "casting": {
+   "image": "atlases/casting.png",
+   "json": "atlases/casting.json",
+   "frames": 22,
+   "size": "512×256"
+  },
+  "npc": {
+   "image": "atlases/npc.png",
+   "json": "atlases/npc.json",
+   "frames": 53,
+   "size": "512×256"
+  },
+  "spellfx": {
+   "image": "atlases/spellfx.png",
+   "json": "atlases/spellfx.json",
+   "frames": 56,
+   "size": "256×256"
+  },
+  "centaur": {
+   "image": "atlases/centaur.png",
+   "json": "atlases/centaur.json",
+   "frames": 86,
+   "size": "1024×512"
+  },
+  "ettin": {
+   "image": "atlases/ettin.png",
+   "json": "atlases/ettin.json",
+   "frames": 70,
+   "size": "1024×512"
+  },
+  "fx": {
+   "image": "atlases/fx.png",
+   "json": "atlases/fx.json",
+   "frames": 78,
+   "size": "256×256"
+  },
+  "decor": {
+   "image": "atlases/decor.png",
+   "json": "atlases/decor.json",
+   "frames": 72,
+   "size": "512×512"
+  },
+  "items": {
+   "image": "atlases/items.png",
+   "json": "atlases/items.json",
+   "frames": 78,
+   "size": "256×256"
+  },
+  "hud": {
+   "image": "atlases/hud.png",
+   "json": "atlases/hud.json",
+   "frames": 149,
+   "size": "512×256"
+  }
+ }
+}

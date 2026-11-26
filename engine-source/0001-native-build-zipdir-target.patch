@@ -1,0 +1,13 @@
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index e3ba5d5..fd1371f 100644
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -113,7 +113,7 @@ endif()
+ # If the native zipdir tool is unavailable (e.g. cross-compiling to Emscripten
+ # on a host with no native C toolchain), fall back to tools/zipdir/zipdir.py,
+ # a small Python replacement.
+-if( NOT TARGET zipdir )
++if( CMAKE_CROSSCOMPILING AND NOT TARGET zipdir )
+ 	find_package( Python3 COMPONENTS Interpreter REQUIRED )
+ 	set( UZDOOM_ZIPDIR_PY "${CMAKE_SOURCE_DIR}/tools/zipdir/zipdir.py" )
+ 	# Placeholder target so DEPENDS zipdir doesn't blow up, and

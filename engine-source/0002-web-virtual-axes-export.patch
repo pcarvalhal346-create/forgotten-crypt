@@ -1,0 +1,53 @@
+diff --git a/cmake/Emscripten.overrides.cmake b/cmake/Emscripten.overrides.cmake
+index 6dc9657..06d6d0b 100644
+--- a/cmake/Emscripten.overrides.cmake
++++ b/cmake/Emscripten.overrides.cmake
+@@ -79,7 +79,7 @@ set(_EMSC_LINK
+   # overlay; _uzdoom_add_look_delta feeds relative mouselook deltas
+   # straight into PostMouseMove (bypasses the DOM/SDL synthetic-event
+   # layer that iOS WebKit clamps). Both defined in c_dispatch.cpp.
+-  "-sEXPORTED_FUNCTIONS=['_main','_malloc','_free','_uzdoom_exec_console_command','_uzdoom_add_look_delta']"
++  "-sEXPORTED_FUNCTIONS=['_main','_malloc','_free','_uzdoom_exec_console_command','_uzdoom_add_look_delta','_uzdoom_set_virtual_axes']"
+   "-sINVOKE_RUN=0"
+   "-sEXIT_RUNTIME=1"
+   "-sASYNCIFY=0"
+diff --git a/src/common/platform/posix/sdl/i_joystick.cpp b/src/common/platform/posix/sdl/i_joystick.cpp
+index 7a7288c..39b7fe6 100644
+--- a/src/common/platform/posix/sdl/i_joystick.cpp
++++ b/src/common/platform/posix/sdl/i_joystick.cpp
+@@ -347,6 +347,22 @@ void I_GetJoysticks(TArray<IJoystickConfig *> &sticks)
+ 		JoystickManager->GetDevices(sticks);
+ }
+ 
++#ifdef __EMSCRIPTEN__
++#include <emscripten.h>
++// The Forgotten Crypt: virtual analog axes set by the browser shell (touch joystick, Gamepad API).
++// They are added to the joystick axes, so they take the engine's own analog path in G_BuildTiccmd
++// (forwardmove/sidemove scaling, run state, yaw/pitch speed) exactly like a physical controller.
++static float WebVirtualAxes[NUM_JOYAXIS];
++extern "C" EMSCRIPTEN_KEEPALIVE void uzdoom_set_virtual_axes(float forward, float side, float yaw, float pitch)
++{
++	auto clamp1 = [](float v) { return v != v ? 0.f : v < -1.f ? -1.f : v > 1.f ? 1.f : v; }; // NaN -> 0
++	WebVirtualAxes[JOYAXIS_Forward] = clamp1(forward);
++	WebVirtualAxes[JOYAXIS_Side] = clamp1(side);
++	WebVirtualAxes[JOYAXIS_Yaw] = clamp1(yaw);
++	WebVirtualAxes[JOYAXIS_Pitch] = clamp1(pitch);
++}
++#endif
++
+ void I_GetAxes(float axes[NUM_JOYAXIS])
+ {
+ 	for (int i = 0; i < NUM_JOYAXIS; ++i)
+@@ -357,6 +373,12 @@ void I_GetAxes(float axes[NUM_JOYAXIS])
+ 	{
+ 		JoystickManager->AddAxes(axes);
+ 	}
++#ifdef __EMSCRIPTEN__
++	for (int i = 0; i < NUM_JOYAXIS; ++i)
++	{
++		axes[i] += WebVirtualAxes[i];
++	}
++#endif
+ }
+ 
+ void I_ProcessJoysticks()

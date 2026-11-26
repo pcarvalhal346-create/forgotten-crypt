@@ -1,0 +1,137 @@
+{
+  "generator": "scripts/build-touch-ui.mjs",
+  "license": "BSD-3-Clause (see public/assets/retro/manifest.json for each frame author)",
+  "icons": {
+    "attack": {
+      "file": "public/ui/attack.png",
+      "atlas": "weapons2",
+      "frame": "FSRDD0",
+      "purpose": "attack button (Lästermaul runesword frame)",
+      "bytes": 6822,
+      "source": "lastermaul",
+      "lump": "sprites/fsrdd0.png",
+      "author": "Amuscaria (Demon Eclipse)",
+      "license": "BSD 3-Clause"
+    },
+    "use": {
+      "file": "public/ui/use.png",
+      "atlas": "items",
+      "frame": "CKYYA0",
+      "purpose": "use / open button (key)",
+      "bytes": 405,
+      "source": "blasphemer",
+      "lump": "sprites/ckyya0.gif",
+      "author": "Stilgar",
+      "license": "BSD 3-Clause"
+    },
+    "potion": {
+      "file": "public/ui/potion.png",
+      "atlas": "items",
+      "frame": "PTN1A0",
+      "purpose": "drink health potion button",
+      "bytes": 479,
+      "source": "blasphemer",
+      "lump": "sprites/ptn1a0.gif",
+      "author": "Stilgar",
+      "license": "BSD 3-Clause"
+    },
+    "weapnext": {
+      "file": "public/ui/weapnext.png",
+      "atlas": "items",
+      "frame": "WPHXA0",
+      "purpose": "next weapon button",
+      "bytes": 670,
+      "source": "blasphemer",
+      "lump": "sprites/wphxa0.gif",
+      "author": "Eriance",
+      "license": "BSD 3-Clause"
+    },
+    "weapprev": {
+      "file": "public/ui/weapprev.png",
+      "atlas": "items",
+      "frame": "WFAXA0",
+      "purpose": "previous weapon button",
+      "bytes": 604,
+      "source": "lastermaul",
+      "lump": "sprites/wfaxa0.png",
+      "author": "Amuscaria (Demon Eclipse)",
+      "license": "BSD 3-Clause"
+    },
+    "sprint": {
+      "file": "public/ui/sprint.png",
+      "atlas": "items",
+      "frame": "SOARA0",
+      "purpose": "run button (wings)",
+      "bytes": 544,
+      "source": "blasphemer",
+      "lump": "sprites/soara0.gif",
+      "author": "Stilgar",
+      "license": "BSD 3-Clause"
+    },
+    "map": {
+      "file": "public/ui/map.png",
+      "atlas": "items",
+      "frame": "SPMPA0",
+      "purpose": "map button (map scroll)",
+      "bytes": 705,
+      "source": "blasphemer",
+      "lump": "sprites/spmpa0.gif",
+      "author": "Stilgar",
+      "license": "BSD 3-Clause"
+    },
+    "menu": {
+      "file": "public/ui/menu.png",
+      "atlas": "decor",
+      "frame": "KGZ1A0",
+      "purpose": "menu / pause button (gargoyle)",
+      "bytes": 1691,
+      "source": "blasphemer",
+      "lump": "sprites/kgz1a0.gif",
+      "author": "Stilgar",
+      "license": "BSD 3-Clause"
+    },
+    "shield": {
+      "file": "public/ui/shield.png",
+      "atlas": "items",
+      "frame": "SHLDA0",
+      "purpose": "reserved: block (Phase 03)",
+      "bytes": 962,
+      "source": "blasphemer",
+      "lump": "sprites/shlda0.gif",
+      "author": "Stilgar",
+      "license": "BSD 3-Clause"
+    },
+    "mana": {
+      "file": "public/ui/mana.png",
+      "atlas": "file",
+      "frame": "public/assets/oga/dark-fantasy-items/mana_crystal.png",
+      "purpose": "mana crystal button (OpenGameArt, CC0)",
+      "bytes": 612,
+      "source": "https://opengameart.org/content/dark-fantasy-item-sprites",
+      "author": "ETTiNGRiNDER",
+      "license": "CC0 1.0"
+    },
+    "frame": {
+      "file": "public/ui/frame.png",
+      "atlas": "hud",
+      "frame": "ARTIBOX",
+      "purpose": "button frame",
+      "bytes": 1432,
+      "source": "blasphemer",
+      "lump": "graphics/artibox.gif",
+      "author": "Stilgar",
+      "license": "BSD 3-Clause"
+    },
+    "framePressed": {
+      "file": "public/ui/framePressed.png",
+      "atlas": "hud",
+      "frame": "SELECTBO",
+      "purpose": "pressed button frame",
+      "bytes": 419,
+      "source": "lastermaul",
+      "lump": "graphics/selectbo.gif",
+      "author": "Stilgar",
+      "license": "BSD 3-Clause"
+    }
+  }
+}

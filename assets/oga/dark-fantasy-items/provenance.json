@@ -1,0 +1,87 @@
+{
+  "page": "https://opengameart.org/content/dark-fantasy-item-sprites",
+  "file": "https://opengameart.org/sites/default/files/00_items.png",
+  "sha256": "471e8c1b516ec20226e66aab73864275cfa99e35ecfceb97682c830a87067f68",
+  "author": "ETTiNGRiNDER",
+  "license": "CC0 1.0",
+  "retrieved": "2026-11-26",
+  "crops": {
+    "mana_crystal": {
+      "file": "public/assets/oga/dark-fantasy-items/mana_crystal.png",
+      "rect": [
+        152,
+        65,
+        12,
+        15
+      ],
+      "purpose": "carried mana crystal (item sprite + touch / HUD icon)",
+      "sha256": "5f04a350d59c6909"
+    },
+    "spellbook": {
+      "file": "public/assets/oga/dark-fantasy-items/spellbook.png",
+      "rect": [
+        221,
+        5,
+        20,
+        22
+      ],
+      "purpose": "reserved: spell button (Phase 03/05)",
+      "sha256": "b5b31e9391b349b9"
+    },
+    "spellbook_fire": {
+      "file": "public/assets/oga/dark-fantasy-items/spellbook_fire.png",
+      "rect": [
+        243,
+        4,
+        21,
+        23
+      ],
+      "purpose": "reserved: second spell slot",
+      "sha256": "9d52728ef36431ac"
+    },
+    "shield_round": {
+      "file": "public/assets/oga/dark-fantasy-items/shield_round.png",
+      "rect": [
+        11,
+        75,
+        16,
+        16
+      ],
+      "purpose": "reserved: block button (Phase 03)",
+      "sha256": "3585cf3ee79b0a8d"
+    },
+    "shield_iron": {
+      "file": "public/assets/oga/dark-fantasy-items/shield_iron.png",
+      "rect": [
+        44,
+        76,
+        12,
+        18
+      ],
+      "purpose": "reserved: block button alternative",
+      "sha256": "8e892057aff9f21d"
+    },
+    "bag": {
+      "file": "public/assets/oga/dark-fantasy-items/bag.png",
+      "rect": [
+        136,
+        7,
+        14,
+        16
+      ],
+      "purpose": "reserved: inventory button (Phase 04)",
+      "sha256": "15cc7a681ba93f89"
+    },
+    "scroll": {
+      "file": "public/assets/oga/dark-fantasy-items/scroll.png",
+      "rect": [
+        160,
+        5,
+        12,
+        16
+      ],
+      "purpose": "reserved: quest / character screen",
+      "sha256": "2ebbe22d51b0ab52"
+    }
+  }
+}

@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no" />
+  <title>The Forgotten Crypt</title>
+  <meta name="description" content="The Forgotten Crypt — a first-person dark fantasy action RPG on the UZDoom engine compiled to WebAssembly." />
+  <meta name="theme-color" content="#0b0907" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  <meta name="apple-mobile-web-app-title" content="Forgotten Crypt" />
+  <link rel="manifest" href="./play.webmanifest" />
+  <link rel="icon" href="./icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+  <script src="./coi-register.js"></script>
+  <style>
+    :root {
+      --bg: #0b0907; --panel: #16110d; --edge: #4a3a28; --bronze: #8a6a3a; --gold: #d8b060; --bone: #e2d5bb; --dim: #8a7a64; --blood: #b03020;
+      --sat: env(safe-area-inset-top, 0px); --sar: env(safe-area-inset-right, 0px); --sab: env(safe-area-inset-bottom, 0px); --sal: env(safe-area-inset-left, 0px);
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    [hidden] { display: none !important; }
+    html, body { margin: 0; height: 100%; background: var(--bg); color: var(--bone); font: 18px/1.4 Georgia, 'Times New Roman', serif; overflow: hidden; overscroll-behavior: none; }
+    body.large-text { font-size: 21px; }
+    button, select, input { font: inherit; color: inherit; }
+    button { min-height: 44px; padding: 8px 14px; background: linear-gradient(#2a2017, #17110c); border: 2px solid var(--edge); box-shadow: 0 0 0 2px #000; cursor: pointer; letter-spacing: 1px; }
+    button:hover:not(:disabled), button:focus-visible { border-color: var(--gold); color: var(--gold); outline: none; }
+    button:disabled { opacity: .5; cursor: wait; }
+    button.danger { border-color: #6a2418; }
+    body.high-contrast button { border-color: var(--gold); background: #000; color: #fff; }
+
+    #launcher { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px;
+      padding: calc(12px + var(--sat)) calc(16px + var(--sar)) calc(12px + var(--sab)) calc(16px + var(--sal)); overflow: auto; }
+    h1 { margin: 0; font-size: clamp(28px, 6vw, 60px); color: var(--gold); letter-spacing: 3px; text-shadow: 3px 3px 0 #000; text-align: center; font-variant: small-caps; }
+    .sub { color: var(--dim); margin: 0; text-align: center; }
+    nav.main { display: flex; flex-direction: column; gap: 8px; width: min(320px, 100%); }
+    .row { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; }
+    .panel { width: min(560px, 100%); background: var(--panel); border: 2px solid var(--edge); padding: 12px 16px; font-size: 15px; }
+    #saveinfo, #caps, #offline, #padinfo, #status { color: var(--dim); font-size: 13px; text-align: center; max-width: 640px; }
+    #errorBox { max-width: 680px; background: #2a0d08; border: 1px solid var(--blood); padding: 8px 12px; font-size: 14px; }
+    #error { white-space: pre-wrap; color: #ffb0a0; }
+    #update { border-color: var(--gold); color: var(--gold); font-size: 14px; }
+    @media (max-height: 480px) { #launcher { justify-content: flex-start; } h1 { font-size: 30px; } nav.main { flex-direction: row; flex-wrap: wrap; justify-content: center; width: 100%; } nav.main button { flex: 1 1 140px; } }
+
+    /* loading screen: real stages, real byte progress or an indeterminate bar */
+    #loading { position: fixed; inset: 0; z-index: 40; background: var(--bg); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 16px; }
+    #loading h2 { margin: 0; color: var(--gold); font-variant: small-caps; letter-spacing: 2px; }
+    #stages { list-style: none; padding: 0; margin: 0; font-size: 15px; color: var(--dim); min-width: min(380px, 90vw); }
+    #stages li::before { content: '○ '; } #stages li.active { color: var(--bone); } #stages li.active::before { content: '◉ '; color: var(--gold); } #stages li.done::before { content: '✓ '; color: #8fbf6a; }
+    #progress { width: min(380px, 90vw); height: 6px; background: #000; border: 1px solid var(--edge); overflow: hidden; }
+    #progress > i { display: block; height: 100%; width: 0; background: var(--gold); transition: width .2s; }
+    #progress > i.indeterminate { width: 30% !important; animation: ind 1.2s linear infinite; }
+    @keyframes ind { from { transform: translateX(-100%); } to { transform: translateX(340%); } }
+    @media (prefers-reduced-motion: reduce) { #progress > i.indeterminate { animation: none; width: 100% !important; opacity: .4; } }
+
+    #screen { position: fixed; inset: 0; background: #000; touch-action: none; }
+    #canvas { display: block; width: 100vw; height: 100dvh; outline: none; image-rendering: pixelated; touch-action: none; }
+
+    /* touch controls: gothic frame (Blasphemer ARTIBOX), pixel icons, restrained opacity */
+    #touch { position: fixed; inset: 0; z-index: 10; touch-action: none; user-select: none; -webkit-user-select: none; }
+    #touch .tc { position: absolute; border-radius: 50%; opacity: var(--tc-opacity, .7); }
+    #touch .tc:not(.tc-stick) { background: url(ui/frame.png) center / 100% 100% no-repeat, radial-gradient(circle, rgba(20,14,9,.55) 0 62%, transparent 64%); image-rendering: pixelated; }
+    #touch .tc i { position: absolute; inset: 18%; background: center / contain no-repeat; image-rendering: pixelated; }
+    #touch .tc b { position: absolute; left: 0; right: 0; bottom: -2px; text-align: center; font: bold 10px/1 Georgia, serif; color: var(--bone); text-shadow: 1px 1px 0 #000; letter-spacing: .5px; pointer-events: none; }
+    #touch .tc.pressed:not(.tc-stick) { background-image: url(ui/framePressed.png), radial-gradient(circle, rgba(216,176,96,.35) 0 62%, transparent 64%); transform: scale(.94); }
+    #touch .tc.pressed i { filter: brightness(1.5); }
+    #touch .tc-stick { border: 3px solid var(--bronze); background: radial-gradient(circle, rgba(20,14,9,.35), rgba(20,14,9,.6)); box-shadow: inset 0 0 0 2px #000, 0 0 0 2px #000; }
+    #touch .tc-knob { position: absolute; left: 30%; top: 30%; width: 40%; height: 40%; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #b08a50, #4a3a28); border: 2px solid #000; }
+    #touch .tc-off { display: none; }
+    #touch.high-contrast .tc { opacity: 1 !important; } #touch.high-contrast .tc b { color: #fff; font-size: 12px; }
+    #touch.editing { background: rgba(0,0,0,.35); } #touch.editing .tc { outline: 2px dashed var(--dim); cursor: move; } #touch.editing .tc.selected { outline-color: var(--gold); }
+
+    /* in-game shell toolbar + menu pad: only while the engine menu is open */
+    #ingame { position: fixed; z-index: 20; top: calc(6px + var(--sat)); right: calc(6px + var(--sar)); display: none; gap: 6px; }
+    #menupad { position: fixed; z-index: 20; bottom: calc(8px + var(--sab)); left: calc(8px + var(--sal)); display: none; grid-template-columns: repeat(3, 52px); gap: 4px; }
+    #menupad button { padding: 0; font-size: 20px; }
+    body[data-context="engineMenu"] #ingame, body[data-context="paused"] #ingame { display: flex; }
+    body[data-context="engineMenu"].touch #menupad { display: grid; }
+    #resume { position: fixed; inset: 0; z-index: 30; background: rgba(0,0,0,.6); display: flex; align-items: center; justify-content: center; font-size: 24px; color: var(--gold); font-variant: small-caps; border: 0; }
+
+    /* portrait guidance on touch devices (orientation lock is not available everywhere) */
+    #rotate { position: fixed; inset: 0; z-index: 50; display: none; background: var(--bg); color: var(--gold); align-items: center; justify-content: center; flex-direction: column; gap: 12px; text-align: center; padding: 24px; }
+    #rotate .glyph { font-size: 64px; transform: rotate(90deg); }
+    @media (orientation: portrait) { body.touch[data-screen="game"] #rotate { display: flex; } }
+
+    /* settings */
+    #settings { position: fixed; z-index: 45; inset: calc(8px + var(--sat)) calc(8px + var(--sar)) calc(8px + var(--sab)) calc(8px + var(--sal)); max-width: 760px; margin: 0 auto; background: var(--panel); border: 2px solid var(--edge); box-shadow: 0 0 0 2px #000; display: flex; flex-direction: column; }
+    #settings[hidden] { display: none; }
+    .st-head { display: flex; align-items: center; border-bottom: 1px solid var(--edge); }
+    .st-head nav { display: flex; overflow-x: auto; flex: 1; }
+    .st-head nav button { border: 0; box-shadow: none; background: none; white-space: nowrap; }
+    .st-head nav button[aria-selected="true"] { color: var(--gold); border-bottom: 2px solid var(--gold); }
+    .st-close { border: 0; box-shadow: none; background: none; }
+    .st-body { overflow-y: auto; padding: 8px 14px; flex: 1; font-size: 15px; -webkit-overflow-scrolling: touch; }
+    .st-row { display: flex; align-items: center; gap: 10px; min-height: 44px; border-bottom: 1px solid #241b13; }
+    .st-row > span { flex: 1; } .st-row input[type=range] { width: min(220px, 40vw); } .st-row output { width: 3.2em; text-align: right; color: var(--dim); }
+    .st-row input[type=checkbox] { width: 24px; height: 24px; accent-color: var(--gold); }
+    .st-row select { max-width: 55vw; background: #0f0b08; border: 1px solid var(--edge); min-height: 40px; }
+    .st-note { color: var(--dim); font-size: 13px; margin: 4px 0; } .st-body h3 { color: var(--gold); font-size: 16px; margin: 14px 0 4px; font-variant: small-caps; }
+    .st-wide { width: 100%; margin: 6px 0; } .st-foot { padding: 8px 14px; border-top: 1px solid var(--edge); }
+    body.high-contrast #settings { background: #000; border-color: var(--gold); } body.high-contrast .st-note { color: #ddd; }
+
+    /* layout editor */
+    #layoutEditor { position: fixed; z-index: 46; top: calc(8px + var(--sat)); left: 50%; transform: translateX(-50%); width: min(360px, 92vw); background: var(--panel); border: 2px solid var(--edge); padding: 8px 12px; font-size: 14px; }
+    #layoutEditor label { display: flex; justify-content: space-between; gap: 8px; margin: 4px 0; align-items: center; }
+    .le-title { color: var(--gold); font-variant: small-caps; } .le-row { display: flex; gap: 6px; } .le-row button { flex: 1; } .le-warn { color: #e0a060; font-size: 12px; min-height: 1em; }
+
+    #inputInspector { position: fixed; z-index: 60; left: calc(4px + var(--sal)); top: calc(40px + var(--sat)); margin: 0; padding: 6px; background: rgba(0,0,0,.75); color: #9f9; font: 11px/1.3 monospace; pointer-events: none; max-width: 70vw; white-space: pre-wrap; }
+  </style>
+  <script type="module" crossorigin src="./assets/play-Dple6qu3.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
+</head>
+<body data-state="uninitialized" data-screen="launcher">
+  <div id="launcher">
+    <h1>The Forgotten Crypt</h1>
+    <p class="sub">A descent into the barrow — UZDoom engine, WebAssembly build</p>
+    <nav class="main">
+      <button id="new">New Game</button>
+      <button id="continue" hidden>Continue</button>
+      <button id="load">Load Game</button>
+      <button id="settingsBtn">Settings</button>
+      <button id="credits">Credits</button>
+    </nav>
+    <div class="row"><button data-act="fullscreen">Fullscreen</button></div>
+    <div id="saveinfo"></div>
+    <button id="update" hidden></button>
+    <div id="creditsPanel" class="panel" hidden>
+      Engine: UZDoom 4.14 (GPL-3.0-or-later), WebAssembly port by abootnet · IWAD: Freedoom 0.13 (BSD-3) ·
+      Art, interface icons and sounds: Blasphemer and Lästermaul contributors (BSD-3) · Music: Paul Wortmann, Cleyton Kauffman (CC0).
+      Full list: ASSET_CREDITS.md in the source repository.
+    </div>
+    <div id="errorBox" hidden><div id="error"></div><button id="retry">Retry</button></div>
+    <div id="status"></div>
+    <div id="offline"></div>
+    <div id="padinfo"></div>
+    <div id="caps"></div>
+  </div>
+  <div id="loading" hidden>
+    <h2>Descending…</h2>
+    <ol id="stages"></ol>
+    <div id="progress"><i class="indeterminate"></i></div>
+  </div>
+  <div id="screen" hidden><canvas id="canvas" tabindex="-1" oncontextmenu="event.preventDefault()"></canvas></div>
+  <div id="ingame"><button id="tb-settings">Settings</button><button id="tb-layout">Touch layout</button><button data-act="fullscreen">Fullscreen</button></div>
+  <div id="menupad" aria-label="Menu navigation">
+    <span></span><button data-key="ArrowUp" aria-label="Up">▲</button><span></span>
+    <button data-key="ArrowLeft" aria-label="Left">◀</button><button data-key="Enter" aria-label="Select">✓</button><button data-key="ArrowRight" aria-label="Right">▶</button>
+    <button data-key="Escape" aria-label="Back">↩</button><button data-key="ArrowDown" aria-label="Down">▼</button><span></span>
+  </div>
+  <button id="resume" hidden>Paused — tap to continue</button>
+  <div id="rotate"><div class="glyph">📱</div><div>Turn your device sideways to play.</div><div class="sub">The game keeps running underneath; nothing is lost.</div></div>
+</body>
+</html>

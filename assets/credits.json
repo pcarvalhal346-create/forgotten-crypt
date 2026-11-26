@@ -1,0 +1,236 @@
+[
+ {
+  "name": "Freedoom",
+  "author": "Contributors to the Freedoom project: Contributors to the Freedoom project, Freedoom contributors",
+  "homepage": "https://freedoom.github.io/",
+  "license": "BSD 3-Clause",
+  "files": 45,
+  "retro": true
+ },
+ {
+  "name": "Lästermaul",
+  "author": "Contributors to the Lastermaul project: 40oz, All CENT* by Burgish, All DRFX* by Amuscaria, All ETTN* and ETTB* frames made by Burgish, Amuscaria, AntonR, Bloax, Burgish, Contributors to the Lastermaul project, ETTiNGRiNDER, Amuscaria, FX12* by apophis, HorrorMovieRei, Protox, Stilgar, apophis, cyb",
+  "homepage": "https://github.com/GeorgePieVG/Lastermaul",
+  "license": "BSD 3-Clause",
+  "files": 325,
+  "retro": true
+ },
+ {
+  "name": "Blasphemer",
+  "author": "Contributors to the Blasphemer project: * Marker *, All MNTR* frames made by Rei, All MUMM* frames made by Rei, Artisticdude, BethOfDeath aka bpeterson, BigProjectAlone, Contributors to the Blasphemer project, Eriance, Espi, Esselfortium, Jute, Jute Gyte, Leilei, Linguica, Mechadon, Neoworm, Printz, Protox, Reinaldo \"Horror Movie Guy\", RottKing, Stilgar, Stilgar, partially recolored by BethOfDeath, Stilgar, recolored by BethOfDeath aka bpeterson, SuperSomariDX, Warfare, Warfare & Stilgar",
+  "homepage": "https://github.com/Blasphemer/blasphemer",
+  "license": "BSD 3-Clause",
+  "files": 859,
+  "retro": true
+ },
+ {
+  "name": "KayKit : Dungeon Remastered 1.0",
+  "author": "Kay Lousberg",
+  "homepage": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+  "license": "CC0 1.0",
+  "files": 64
+ },
+ {
+  "name": "KayKit : Halloween Bits 1.0",
+  "author": "Kay Lousberg",
+  "homepage": "https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0",
+  "license": "CC0 1.0",
+  "files": 22
+ },
+ {
+  "name": "KayKit : Character Pack Skeletons 1.0",
+  "author": "Kay Lousberg",
+  "homepage": "https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Skeletons-1.0",
+  "license": "CC0 1.0",
+  "files": 10
+ },
+ {
+  "name": "KayKit : Character Pack Adventurers 1.0",
+  "author": "Kay Lousberg",
+  "homepage": "https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0",
+  "license": "CC0 1.0",
+  "files": 7
+ },
+ {
+  "name": "ambientCG Bricks089",
+  "author": "Lennart Demes (ambientCG)",
+  "homepage": "https://ambientcg.com/view?id=Bricks089",
+  "license": "CC0 1.0",
+  "files": 2
+ },
+ {
+  "name": "ambientCG PavingStones142",
+  "author": "Lennart Demes (ambientCG)",
+  "homepage": "https://ambientcg.com/view?id=PavingStones142",
+  "license": "CC0 1.0",
+  "files": 2
+ },
+ {
+  "name": "ambientCG Rock030",
+  "author": "Lennart Demes (ambientCG)",
+  "homepage": "https://ambientcg.com/view?id=Rock030",
+  "license": "CC0 1.0",
+  "files": 2
+ },
+ {
+  "name": "ambientCG Wood080",
+  "author": "Lennart Demes (ambientCG)",
+  "homepage": "https://ambientcg.com/view?id=Wood080",
+  "license": "CC0 1.0",
+  "files": 2
+ },
+ {
+  "name": "ambientCG Bricks066",
+  "author": "Lennart Demes (ambientCG)",
+  "homepage": "https://ambientcg.com/view?id=Bricks066",
+  "license": "CC0 1.0",
+  "files": 2
+ },
+ {
+  "name": "RPG Audio (50 RPG sound effects)",
+  "author": "Kenney (www.kenney.nl)",
+  "homepage": "https://opengameart.org/content/50-rpg-sound-effects",
+  "license": "CC0 1.0",
+  "files": 21
+ },
+ {
+  "name": "RPG Sound Pack",
+  "author": "artisticdude",
+  "homepage": "https://opengameart.org/content/rpg-sound-pack",
+  "license": "CC0 1.0",
+  "files": 12
+ },
+ {
+  "name": "80 CC0 creature SFX",
+  "author": "rubberduck",
+  "homepage": "https://opengameart.org/content/80-cc0-creature-sfx",
+  "license": "CC0 1.0",
+  "files": 5
+ },
+ {
+  "name": "Interface Sounds",
+  "author": "Kenney (www.kenney.nl)",
+  "homepage": "https://opengameart.org/content/interface-sounds",
+  "license": "CC0 1.0",
+  "files": 6
+ },
+ {
+  "name": "Starter Kit FPS (sounds)",
+  "author": "Kenney",
+  "homepage": "https://github.com/KenneyNL/Starter-Kit-FPS",
+  "license": "MIT",
+  "files": 4
+ },
+ {
+  "name": "Starter Kit 3D Platformer (sounds)",
+  "author": "Kenney",
+  "homepage": "https://github.com/KenneyNL/Starter-Kit-3D-Platformer",
+  "license": "MIT",
+  "files": 2
+ },
+ {
+  "name": "Dungeon Ambience",
+  "author": "yd",
+  "homepage": "https://opengameart.org/content/dungeon-ambience",
+  "license": "CC0 1.0",
+  "files": 1
+ },
+ {
+  "name": "Within the Abandoned Castle",
+  "author": "Spring Spring",
+  "homepage": "https://opengameart.org/content/within-the-abandoned-castle",
+  "license": "CC0 1.0",
+  "files": 1
+ },
+ {
+  "name": "Animated Fire",
+  "author": "Ben Hickling",
+  "homepage": "https://opengameart.org/content/animated-fire",
+  "license": "CC0 1.0",
+  "files": 1
+ },
+ {
+  "name": "Animated Particle Effects #1",
+  "author": "para",
+  "homepage": "https://opengameart.org/content/animated-particle-effects-1",
+  "license": "CC0 1.0",
+  "files": 1
+ },
+ {
+  "name": "Dripping Water Loop",
+  "author": "qubodup",
+  "homepage": "https://opengameart.org/content/dripping-water-loop",
+  "license": "CC0 1.0",
+  "files": 1
+ },
+ {
+  "name": "Fire Crackling",
+  "author": "Jordan Irwin (AntumDeluge)",
+  "homepage": "https://opengameart.org/content/fire-crackling",
+  "license": "CC0 1.0",
+  "files": 1
+ },
+ {
+  "name": "Wind Woosh Loop",
+  "author": "sketchman3",
+  "homepage": "https://opengameart.org/content/wind-whoosh-loop",
+  "license": "CC0 1.0",
+  "files": 1
+ },
+ {
+  "name": "Ghost/Monster Voice (moaning, growling)",
+  "author": "qubodup",
+  "homepage": "https://opengameart.org/content/ghost-monster-voice-moaning-growling",
+  "license": "CC0 1.0",
+  "files": 4
+ },
+ {
+  "name": "Bones Rattle",
+  "author": "congusbongus",
+  "homepage": "https://opengameart.org/content/bones-rattle",
+  "license": "CC0 1.0",
+  "files": 4
+ },
+ {
+  "name": "Deep Bone Crack/Break SFX",
+  "author": "Zane Little Music",
+  "homepage": "https://opengameart.org/content/deep-bone-crackbreak-sfx",
+  "license": "CC0 1.0",
+  "files": 3
+ },
+ {
+  "name": "Dark Cavern Ambient",
+  "author": "Paul Wortmann",
+  "homepage": "https://opengameart.org/content/dark-cavern-ambient",
+  "license": "CC0 1.0",
+  "files": 1
+ },
+ {
+  "name": "Loopable Dungeon Ambience",
+  "author": "JaggedStone",
+  "homepage": "https://opengameart.org/content/loopable-dungeon-ambience",
+  "license": "CC0 1.0",
+  "files": 1
+ },
+ {
+  "name": "Ambient Horror Track 01",
+  "author": "Cleyton Kauffman",
+  "homepage": "https://opengameart.org/content/ambient-horror-track-01",
+  "license": "CC0 1.0",
+  "files": 1
+ },
+ {
+  "name": "Jacquard 12 (via Fontsource)",
+  "author": "Sarah Cadigan-Fried",
+  "homepage": "https://fonts.google.com/specimen/Jacquard+12",
+  "license": "SIL OFL 1.1",
+  "files": 1
+ },
+ {
+  "name": "VT323 (via Fontsource)",
+  "author": "Peter Hull",
+  "homepage": "https://fonts.google.com/specimen/VT323",
+  "license": "SIL OFL 1.1",
+  "files": 1
+ }
+]

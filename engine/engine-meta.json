@@ -1,0 +1,71 @@
+{
+  "engine": "UZDoom 4.14.3",
+  "portCommit": "5c2f1e155e3febe4cb7d1694d8b44bfa450df81e",
+  "pinnedCommit": "5c2f1e155e3febe4cb7d1694d8b44bfa450df81e",
+  "emscripten": "emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 3.1.74 (1092ec30a3fb1d46b1782ff1b4db5094d3d06ae5)",
+  "emsdkPinned": "3.1.74",
+  "buildDate": "2026-11-26T05:54:16.787Z",
+  "configuration": {
+    "buildType": "Release",
+    "initialMemoryMB": 128,
+    "maximumMemory": "2GB"
+  },
+  "features": {
+    "pthreads": true,
+    "webgl2": true,
+    "idbfs": true,
+    "requiresCrossOriginIsolation": true,
+    "exports": [
+      "uzdoom_exec_console_command",
+      "uzdoom_add_look_delta",
+      "uzdoom_sync_saves",
+      "uzdoom_set_virtual_axes"
+    ]
+  },
+  "artifacts": {
+    "uzdoom.js": {
+      "bytes": 706290,
+      "sha256": "2b624ce5c54c4f97138891af329f4f97c51a0201e64651a3cdd80a6faa0dd05f"
+    },
+    "uzdoom.wasm": {
+      "bytes": 9427355,
+      "sha256": "0318f5c7106ecc520b6c801134fa1ce1ca8c3fb3928e5f7e2a613153d43e1fb4"
+    },
+    "uzdoom.data": {
+      "bytes": 57582824,
+      "sha256": "e31cf32a50137ca8d9843225276f7287b6af2b5743ea25b8fb6c59d975e0c653"
+    },
+    "uzdoom.pk3": {
+      "bytes": 2988981,
+      "sha256": "86b52fa02e171f257a0a2df5e7ea7cef677c1c391b79ef00e978af0c4332d0cd"
+    },
+    "game_support.pk3": {
+      "bytes": 2375551,
+      "sha256": "67f938aa42de1595e13e9761d53ec19f0d35f0d37f7c104bb403e92c9a674e62"
+    },
+    "brightmaps.pk3": {
+      "bytes": 246389,
+      "sha256": "a060d22b6b1ae25f9376ec375d90f39e00c1e7a70981e909d5615d4ff52baacd"
+    },
+    "lights.pk3": {
+      "bytes": 23705,
+      "sha256": "8f4ab4ad9dbfc1e78040d533c57f96cfd22f536f81f0365f6388295df183ba78"
+    },
+    "game_widescreen_gfx.pk3": {
+      "bytes": 5530182,
+      "sha256": "77b064b0db2534e0f449219e08d829796a1b629c611237fd54e9c59c4200ee60"
+    },
+    "soundfonts/uzdoom.sf2": {
+      "bytes": 3299098,
+      "sha256": "a9058609b07c1f0e0c1f420e76c2e80ba78136e6173e836caab51ffb13e552f1"
+    },
+    "fm_banks/GENMIDI.GS.wopl": {
+      "bytes": 118767,
+      "sha256": "3e90b1e13007fb97c29d4a6f819519f1065892495c259961913317402a779514"
+    },
+    "fm_banks/gs-by-papiezak-and-sneakernets.wopn": {
+      "bytes": 274864,
+      "sha256": "488327960374b95dcc302e5586622a62fc21bdda7082f92a40258002ed267f40"
+    }
+  }
+}

@@ -1,0 +1,227 @@
+{
+ "app": "1.0.0+fc55332",
+ "engine": "0318f5c7106e",
+ "content": "9c6a765b0647",
+ "assets": "39fac8a36f9b",
+ "saveFormat": 1,
+ "buildId": "217f442db7f80fe6",
+ "built": "2026-11-26T11:36:35.781Z",
+ "totalBytes": 84100771,
+ "files": [
+  {
+   "path": "assets/modulepreload-polyfill-B5Qt9EMX.js",
+   "bytes": 711,
+   "sha256": "d2a32840421496e872ade591618d2fa5c33797605d1aec04301717e5a90757d0"
+  },
+  {
+   "path": "assets/play-Dple6qu3.js",
+   "bytes": 67903,
+   "sha256": "498e6b698cd28f08992dbb48bb197770e2e3fa445fde5490ebd52007f73490c0"
+  },
+  {
+   "path": "coi-register.js",
+   "bytes": 733,
+   "sha256": "df625af0fef7e68d2543336a0e8b32d352f241f7a385749e08df452c73b087ad"
+  },
+  {
+   "path": "engine/brightmaps.pk3",
+   "bytes": 246389,
+   "sha256": "a060d22b6b1ae25f9376ec375d90f39e00c1e7a70981e909d5615d4ff52baacd"
+  },
+  {
+   "path": "engine/engine-meta.json",
+   "bytes": 2319,
+   "sha256": "c608b9076a676106bb15313c414b010a2c75cabb119e65f6ecf754cb23ca69e5"
+  },
+  {
+   "path": "engine/fm_banks/GENMIDI.GS.wopl",
+   "bytes": 118767,
+   "sha256": "3e90b1e13007fb97c29d4a6f819519f1065892495c259961913317402a779514"
+  },
+  {
+   "path": "engine/fm_banks/gs-by-papiezak-and-sneakernets.wopn",
+   "bytes": 274864,
+   "sha256": "488327960374b95dcc302e5586622a62fc21bdda7082f92a40258002ed267f40"
+  },
+  {
+   "path": "engine/game_support.pk3",
+   "bytes": 2375551,
+   "sha256": "67f938aa42de1595e13e9761d53ec19f0d35f0d37f7c104bb403e92c9a674e62"
+  },
+  {
+   "path": "engine/game_widescreen_gfx.pk3",
+   "bytes": 5530182,
+   "sha256": "77b064b0db2534e0f449219e08d829796a1b629c611237fd54e9c59c4200ee60"
+  },
+  {
+   "path": "engine/lights.pk3",
+   "bytes": 23705,
+   "sha256": "8f4ab4ad9dbfc1e78040d533c57f96cfd22f536f81f0365f6388295df183ba78"
+  },
+  {
+   "path": "engine/soundfonts/uzdoom.sf2",
+   "bytes": 3299098,
+   "sha256": "a9058609b07c1f0e0c1f420e76c2e80ba78136e6173e836caab51ffb13e552f1"
+  },
+  {
+   "path": "engine/uzdoom.data",
+   "bytes": 57582824,
+   "sha256": "e31cf32a50137ca8d9843225276f7287b6af2b5743ea25b8fb6c59d975e0c653"
+  },
+  {
+   "path": "engine/uzdoom.js",
+   "bytes": 706290,
+   "sha256": "2b624ce5c54c4f97138891af329f4f97c51a0201e64651a3cdd80a6faa0dd05f"
+  },
+  {
+   "path": "engine/uzdoom.pk3",
+   "bytes": 2988981,
+   "sha256": "86b52fa02e171f257a0a2df5e7ea7cef677c1c391b79ef00e978af0c4332d0cd"
+  },
+  {
+   "path": "engine/uzdoom.wasm",
+   "bytes": 9427355,
+   "sha256": "0318f5c7106ecc520b6c801134fa1ce1ca8c3fb3928e5f7e2a613153d43e1fb4"
+  },
+  {
+   "path": "game/forgotten-crypt.json",
+   "bytes": 747,
+   "sha256": "45ac81064f71bdfc21e5e0ae97880458c8af56cf64948a41ace98903e6429b45"
+  },
+  {
+   "path": "game/forgotten-crypt.pk3",
+   "bytes": 1374207,
+   "sha256": "9c6a765b0647bf1d1efb447fd1c19a6ff01c9ad50e2fa92a9f672e40463201f5"
+  },
+  {
+   "path": "icons/apple-touch-icon.png",
+   "bytes": 2610,
+   "sha256": "36565ded355af20d6d22772c362bd3fd638cf9338cf9f3ed7c9450f98e9780ec"
+  },
+  {
+   "path": "icons/icon-144.png",
+   "bytes": 2222,
+   "sha256": "3c65537fd3675520254857c1ca9819d599f73610726beeb68b7c2404bab12741"
+  },
+  {
+   "path": "icons/icon-192.png",
+   "bytes": 2736,
+   "sha256": "c15f2b6d87a651078f25e4ff86604a9143987c340cab8babb393ec1dd5e04c53"
+  },
+  {
+   "path": "icons/icon-256.png",
+   "bytes": 3869,
+   "sha256": "7956820ba20bf0def9423700820362cc2f37aa7d34e1c8ab79f1fbf076a02f9a"
+  },
+  {
+   "path": "icons/icon-384.png",
+   "bytes": 6958,
+   "sha256": "7a40586ede9822529d4199188e3524b5be076a9454cb36d45262e0f5933ac204"
+  },
+  {
+   "path": "icons/icon-48.png",
+   "bytes": 1279,
+   "sha256": "3e651b0f68ce0f24df5d5392ac5de5d90f392f365376fad6a4ee2b8c774e5e3e"
+  },
+  {
+   "path": "icons/icon-512.png",
+   "bytes": 10671,
+   "sha256": "209e80e76a0ae8690bee6672dba393b1a32fbd2f4a232060f9bac2708ba71e2b"
+  },
+  {
+   "path": "icons/icon-72.png",
+   "bytes": 1386,
+   "sha256": "baf7d35a5431c4a53d123697922242381267eb622970436f8fa92b8644a82d82"
+  },
+  {
+   "path": "icons/icon-96.png",
+   "bytes": 1680,
+   "sha256": "74427674c5cfc9e0425b3503e48686e023a72fb9d152cd623764462ea49c2fe8"
+  },
+  {
+   "path": "icons/icon-maskable-192.png",
+   "bytes": 2745,
+   "sha256": "4534a806cfdffcaf9e481e47fb58464c971ceb367d4eb88ac6082e9dd6742de4"
+  },
+  {
+   "path": "icons/icon-maskable-512.png",
+   "bytes": 10115,
+   "sha256": "be21bfedfbc83371bd1b1c0ac7e590f72a1c51572df0171a6c1c34646b12e813"
+  },
+  {
+   "path": "play.html",
+   "bytes": 13283,
+   "sha256": "b244fd9ba4419822f44b676f2aa66a4d3ebb9c97a5c2eae405964be9219d3995"
+  },
+  {
+   "path": "play.webmanifest",
+   "bytes": 1379,
+   "sha256": "5e7c71d67cccc9490f7d3780f1e7b0fe3c3ed10a228a42a0da5fa09f32ba10ae"
+  },
+  {
+   "path": "ui/attack.png",
+   "bytes": 6822,
+   "sha256": "c4dcd992513b6540c9b140d0f77f36a3fc0104fed680f1984c2cc9429e85a61f"
+  },
+  {
+   "path": "ui/frame.png",
+   "bytes": 1432,
+   "sha256": "4cda53d3e8b61dce040eb04f1a3b9470a114182aac269e86a57ed1688fc2c420"
+  },
+  {
+   "path": "ui/framePressed.png",
+   "bytes": 419,
+   "sha256": "976a0103a7deb9601ff0c00fc78caf354b15af078bd866ddcf0795e5d2e66af9"
+  },
+  {
+   "path": "ui/mana.png",
+   "bytes": 612,
+   "sha256": "50ba830da46fb3598c358eb724b05e9801d2554a99e8d60ecffcfef8388942b6"
+  },
+  {
+   "path": "ui/map.png",
+   "bytes": 705,
+   "sha256": "0e95df8d3f45e070b1d3dd209510f65bbe917a129fdffe7c6f2bccc0205e70cb"
+  },
+  {
+   "path": "ui/menu.png",
+   "bytes": 1691,
+   "sha256": "6d0204c6f8fdc4b9db1b7be4db97f3b0a399d2d91517ee1ab678a87d940c15d6"
+  },
+  {
+   "path": "ui/potion.png",
+   "bytes": 479,
+   "sha256": "bd9d6e6cbea16c15a303ae8d16f8ab6d59abba6f69d214d611f6eb75ca538d11"
+  },
+  {
+   "path": "ui/shield.png",
+   "bytes": 962,
+   "sha256": "6f6a7c16e827ed9d501365fbab27f39e6d610ad4e343e1a6b161aa9e247321e8"
+  },
+  {
+   "path": "ui/sprint.png",
+   "bytes": 544,
+   "sha256": "ea7d82b1dd620da6de363bfcfcfbcb5268733ac385fb7db3ee9a5ff9ed31515c"
+  },
+  {
+   "path": "ui/touch-ui.json",
+   "bytes": 3867,
+   "sha256": "edb4da9e4deef33b686112b5bd432d17fd0a0133c564154213a6bda7093fbb4a"
+  },
+  {
+   "path": "ui/use.png",
+   "bytes": 405,
+   "sha256": "19b7110c29d84d023a8ff204d228d7cfcb8f22af8beaac4c3b4252a1e432a11e"
+  },
+  {
+   "path": "ui/weapnext.png",
+   "bytes": 670,
+   "sha256": "20e85e8de867f633c1a05a77cea617e97dc2c18403b335c119a03d21c65e1647"
+  },
+  {
+   "path": "ui/weapprev.png",
+   "bytes": 604,
+   "sha256": "654d65f4cfadb8c20ed4586be4817ddb8b5f654bee3e753ee6504d00d29375e0"
+  }
+ ]
+}

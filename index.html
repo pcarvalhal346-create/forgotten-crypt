@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="theme-color" content="#000000" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" href="./icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+  <title>The Forgotten Crypt</title>
+  <meta name="description" content="A first-person dark fantasy action RPG in the spirit of Hexen and Diablo." />
+  <script type="module" crossorigin src="./assets/main-MyeSKrfF.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="stylesheet" crossorigin href="./assets/main-CxSbp_uF.css">
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <!-- HUD -->
+  <div id="hud" class="hidden">
+    <div id="floor-label"></div>
+    <div id="compass"><div id="compass-strip"></div><div class="compass-mark"></div></div>
+    <div id="messages"></div>
+    <div id="crosshair"></div>
+    <div id="dmg-ring"></div>
+    <div id="popup"></div>
+    <div id="prompt" class="hidden"></div>
+    <div id="bossbar" class="hidden"><div class="boss-name"></div><div class="bar"><div class="fill"></div></div></div>
+    <div id="vitals" class="frame">
+      <div class="vital"><span class="label">LIFE</span><div class="bar hp"><div class="fill"></div><div class="ghost"></div></div><span class="num" id="hp-num"></span></div>
+      <div class="vital"><span class="label">STAM</span><div class="bar st"><div class="fill"></div></div></div>
+    </div>
+    <div id="belt" class="frame">
+      <div class="slot" title="Healing potions [Q]"><span class="icon potion">♥</span><span id="potion-count">0</span><small>Q</small></div>
+      <div class="slot" title="Gold"><span class="icon gold">◉</span><span id="gold-count">0</span></div>
+      <div class="slot" id="key-slot" title="Crypt Key"><span class="icon key">⚷</span></div>
+    </div>
+  </div>
+
+  <!-- Screens -->
+  <div id="loading" class="screen">
+    <h1 class="title">The Forgotten Crypt</h1>
+    <div class="loadbar"><div class="fill"></div></div>
+    <p id="load-label">Gathering bones…</p>
+  </div>
+
+  <div id="menu" class="screen hidden">
+    <h1 class="title">The Forgotten<br>Crypt</h1>
+    <p class="subtitle"><span class="orn">✠</span> a descent into the barrow of the Bone Warden <span class="orn">✠</span></p>
+    <nav class="buttons">
+      <button data-action="continue" id="menu-continue" class="hidden">Continue <small id="menu-continue-info"></small></button>
+      <button data-action="new-game">New Game</button>
+      <button data-action="new-game-seed">New Game <small>(choose world seed)</small></button>
+      <button data-action="start">Prologue: The Warden's Barrow</button>
+      <button data-action="settings">Settings</button>
+      <button data-action="controls">Controls</button>
+      <button data-action="credits">Credits</button>
+    </nav>
+    <p class="footer">Built with Three.js · Art &amp; sound: Blasphemer &amp; Freedoom (BSD) and other free CC0 / MIT / OFL assets</p>
+  </div>
+
+  <div id="pause" class="screen dim hidden">
+    <h2>Paused</h2>
+    <nav class="buttons">
+      <button data-action="resume">Resume</button>
+      <button data-action="inventory">Inventory</button>
+      <button data-action="skills">Skills</button>
+      <button data-action="settings">Settings</button>
+      <button data-action="controls">Controls</button>
+      <button data-action="quit" id="pause-quit">Save &amp; Quit</button>
+    </nav>
+  </div>
+
+  <div id="inventory" class="screen dim hidden">
+    <div class="panel">
+      <h2>Inventory</h2>
+      <div id="inv-root"></div>
+      <nav class="buttons row"><button data-action="close-inventory">Close [I]</button></nav>
+    </div>
+  </div>
+
+  <div id="settings" class="screen dim hidden">
+    <div class="panel">
+      <h2>Settings</h2>
+      <div id="settings-form"></div>
+      <nav class="buttons row"><button data-action="defaults">Defaults</button><button data-action="back">Back</button></nav>
+    </div>
+  </div>
+
+  <div id="controls" class="screen dim hidden">
+    <div class="panel">
+      <h2>Controls</h2>
+      <table class="keys">
+        <tr><td>W A S D</td><td>Move</td></tr>
+        <tr><td>Mouse</td><td>Look</td></tr>
+        <tr><td>Left click / J</td><td>Light attack (tap) · <b>Heavy attack</b> (hold, release)</td></tr>
+        <tr><td>Right click (hold) / F</td><td>Block · raise it <b>just before</b> a blow lands to <b>parry</b></td></tr>
+        <tr><td>Shift</td><td>Sprint (uses stamina)</td></tr>
+        <tr><td>E</td><td>Interact: doors, chests, items, walls</td></tr>
+        <tr><td>Q / 1</td><td>Drink healing potion</td></tr>
+        <tr><td>I / Tab</td><td>Inventory</td></tr>
+        <tr><td>Esc</td><td>Pause</td></tr>
+        <tr><td>R / 2</td><td>Switch gauntlet ⇄ fists</td></tr>
+        <tr><td>M</td><td>Dungeon map</td></tr>
+      </table>
+      <table class="keys touch-only">
+        <tr><td>Left thumb</td><td>Move (stick appears where you touch)</td></tr>
+        <tr><td>Right thumb drag</td><td>Look</td></tr>
+        <tr><td>⚔ / ◍</td><td>Attack / hold to block</td></tr>
+        <tr><td>USE · ♥ · ⇄ · RUN</td><td>Interact · potion · switch weapon · sprint</td></tr>
+      </table>
+      <p class="hint">Enemies' eyes flare before they strike. Parried or staggered foes take critical hits.<br>Attacks and blocks drain stamina. Watch the floor — and listen to the walls.</p>
+      <nav class="buttons row"><button data-action="back">Back</button></nav>
+    </div>
+  </div>
+
+  <div id="credits" class="screen dim hidden">
+    <div class="panel wide">
+      <h2>Credits</h2>
+      <div id="credits-list"></div>
+      <nav class="buttons row"><button data-action="back">Back</button></nav>
+    </div>
+  </div>
+
+  <div id="seed" class="screen dim hidden">
+    <div class="panel">
+      <h2>New Game — World Seed</h2>
+      <p class="hint">The same seed always carves the same six floors. Starting a new game replaces your saved character.</p>
+      <input id="seed-input" type="text" maxlength="24" placeholder="e.g. ASH-4821" autocomplete="off" spellcheck="false" />
+      <nav class="buttons row"><button data-action="seed-go">Descend</button><button data-action="back">Back</button></nav>
+    </div>
+  </div>
+
+  <div id="class" class="screen dim hidden">
+    <div class="panel wide">
+      <h2>Choose Your Class</h2>
+      <p class="hint" style="text-align:center">Your character keeps its level, skills and items for the whole campaign, through Normal, Nightmare and Hell.</p>
+      <div id="class-list" class="class-list"></div>
+      <nav class="buttons row"><button data-action="back">Back</button></nav>
+    </div>
+  </div>
+
+  <div id="skills" class="screen dim hidden">
+    <div class="panel wide">
+      <h2 id="skills-title">Skills</h2>
+      <p class="hint" id="skills-points" style="text-align:center"></p>
+      <div id="skills-list" class="skills-list"></div>
+      <nav class="buttons row"><button data-action="close-skills">Close [K]</button></nav>
+    </div>
+  </div>
+
+  <div id="waypoint" class="screen dim hidden">
+    <div class="panel">
+      <h2>Waypoints</h2>
+      <p class="hint" id="waypoint-char"></p>
+      <nav class="buttons" id="waypoint-list"></nav>
+      <nav class="buttons row"><button data-action="back">Back</button></nav>
+    </div>
+  </div>
+
+  <div id="transition" class="screen hidden">
+    <p class="subtitle">You descend deeper…</p>
+    <h1 class="title" id="transition-floor">Floor 2</h1>
+    <h2 id="transition-name"></h2>
+    <p class="subtitle" id="transition-sub"></p>
+  </div>
+
+  <div id="map" class="hidden">
+    <div class="panel map-panel">
+      <h2 id="map-title">Map</h2>
+      <canvas id="map-canvas"></canvas>
+      <p class="hint">[M] close · red: locked · blue: the way down</p>
+    </div>
+  </div>
+
+  <div id="note" class="screen dim hidden">
+    <div class="panel parchment">
+      <div id="note-text"></div>
+      <nav class="buttons row"><button data-action="close-note">Close [E]</button></nav>
+    </div>
+  </div>
+
+  <div id="death" class="screen blood hidden">
+    <h1 class="title red">You Have Perished</h1>
+    <p id="death-tip" class="subtitle"></p>
+    <div id="death-stats" class="stats"></div>
+    <nav class="buttons">
+      <button data-action="restart">Rise Again</button>
+      <button data-action="waypoints" id="death-waypoints" class="hidden">Waypoints</button>
+      <button data-action="quit">Main Menu</button>
+    </nav>
+  </div>
+
+  <div id="victory" class="screen dim hidden">
+    <h1 class="title gold" id="victory-title">You Escaped the Crypt</h1>
+    <p class="subtitle">The Bone Warden is dust. Daylight burns your eyes.</p>
+    <p class="subtitle" id="victory-unlock"></p>
+    <div id="victory-stats" class="stats"></div>
+    <nav class="buttons">
+      <button data-action="restart" id="victory-restart">Descend Again</button>
+      <button data-action="quit">Main Menu</button>
+    </nav>
+  </div>
+
+  <!-- Mobile touch controls (landscape) -->
+  <div id="touch" class="hidden">
+    <div id="stick-zone"><div id="stick-base"><div id="stick-knob"></div></div><span class="zone-hint">MOVE</span></div>
+    <div id="look-zone"><span class="zone-hint">LOOK</span></div>
+    <div class="tbtn" id="t-attack">⚔</div>
+    <div class="tbtn" id="t-block">◍</div>
+    <div class="tbtn small" id="t-use">USE</div>
+    <div class="tbtn small" id="t-potion">♥</div>
+    <div class="tbtn small" id="t-weapon">⇄</div>
+    <div class="tbtn small" id="t-sprint">RUN</div>
+    <div class="tbtn small skill" id="t-skill1">Z</div>
+    <div class="tbtn small skill" id="t-skill2">X</div>
+    <div class="tbtn tiny" id="t-skills">SKL</div>
+    <div class="tbtn tiny" id="t-inv">BAG</div>
+    <div class="tbtn tiny" id="t-map">MAP</div>
+    <div class="tbtn tiny" id="t-pause">II</div>
+  </div>
+  <div id="rotate"><div class="rotate-icon">⟲</div><p>Rotate your device to landscape</p></div>
+
+  <div id="click-to-play" class="hidden">Click to continue</div>
+  <div id="error" class="hidden"></div>
+
+</body>
+</html>
